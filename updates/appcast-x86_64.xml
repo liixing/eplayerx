@@ -4,35 +4,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.71</title>
-      <pubDate>Sun, 29 Nov 2026 11:20:01 GMT</pubDate>
-      <sparkle:version>166</sparkle:version>
-      <sparkle:shortVersionString>1.2.71</sparkle:shortVersionString>
+      <title>EplayerX 1.2.72</title>
+      <pubDate>Sun, 29 Nov 2026 15:05:54 GMT</pubDate>
+      <sparkle:version>168</sparkle:version>
+      <sparkle:shortVersionString>1.2.72</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 从影片或剧集详情页点击类型，即可浏览同类型内容。
-- 改善首页轮播的评分展示，可补充媒体服务器条目缺少的评分。
-- 播放时可长按跳过片头、前情回顾或片尾的按钮，关闭当前段落的提示和自动跳过。
-- 改善部分视频拖动进度后的播放恢复、HLS 播放稳定性和字幕渲染。
-- 改善自定义媒体徽标的帧率识别，并修复部分系统上载入和合并续播记录时的兼容性问题。
+- 改善首页和服务器首页轮播的背景图加载与切换，让翻页更连贯。
+- 优化详情页的影片信息布局，保留原有信息行，也可点按类型浏览更多影片。
+- 播放时可将字幕插件找到的字幕设为第二字幕。
+- 更新 Pro 页面，方便查看会员权益与订阅方案。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Click a genre on a movie or series detail page to browse more titles in that genre.
-- The Home carousel can now fill in ratings missing from media server items.
-- Press and hold the skip button during an intro, recap, or credits to dismiss the prompt and turn off auto-skip for that segment.
-- Improved playback recovery after seeking in some videos, HLS playback stability, and subtitle rendering.
-- Improved frame rate detection for custom media badges and fixed a compatibility issue when loading and merging continue-watching history on some systems.
+- Improved background artwork loading and transitions in the Home and server carousels.
+- Refined the details page layout. Click a genre in the metadata line to browse more titles.
+- Use subtitles found by subtitle plug-ins as the secondary subtitle track.
+- Updated the Pro page to make benefits and subscription options easier to browse.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.71-macos/EplayerX-1.2.71-166-macOS-Intel.zip" sparkle:edSignature="hvNhMZtfX6Qt3X8xoIPEAxEkcSJ916w7xTB2kTTXbU5oBKOUfqaNYvGbL1eHdfavGHnQp0gxooSleAefrbELDw==" length="74464331" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.72-macos/EplayerX-1.2.72-168-macOS-Intel.zip" sparkle:edSignature="imkgI7XlUW6KfVFGX/Q8frtpvMqC7W630Nsg3YC82KyhUyNyfVZK1dRyVMKx4XT6q1RuRHYotw4e5JWQRI1HBg==" length="74503471" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: XljRMHayjA4myEue+FYe9k4CfCrSGq3j58ZYaNz6bXWV42BYkUOgbV9DJkWzhrhe0F1kIbhJUdfrG39HfiDsBQ==
-length: 2260
+edSignature: nxWNqiVDpp0KTjP38XwrB84lc+ac76sCDwXq0PNUN18kPfSUWU8ls4rYnSw5trYMJ2FnXJlTfLg4xUo7vy8VDQ==
+length: 1879
 -->
