@@ -4,33 +4,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.72</title>
-      <pubDate>Sun, 29 Nov 2026 15:05:48 GMT</pubDate>
-      <sparkle:version>168</sparkle:version>
-      <sparkle:shortVersionString>1.2.72</sparkle:shortVersionString>
+      <title>EplayerX 1.2.73</title>
+      <pubDate>Tue, 01 Dec 2026 03:19:31 GMT</pubDate>
+      <sparkle:version>170</sparkle:version>
+      <sparkle:shortVersionString>1.2.73</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 改善首页和服务器首页轮播的背景图加载与切换，让翻页更连贯。
-- 优化详情页的影片信息布局，保留原有信息行，也可点按类型浏览更多影片。
-- 播放时可将字幕插件找到的字幕设为第二字幕。
-- 更新 Pro 页面，方便查看会员权益与订阅方案。
+- 播放 Jellyfin 和飞牛影视的内容时，可读取服务器提供的片头、片尾等标记，在播放器中提示跳过。
+- 改善飞牛影视「继续观看」中的剧集识别，以及电影和剧集的资料匹配。
+- 改善从「继续观看」恢复播放和选择片源时的响应。
+- 减少播放进度条的不必要刷新，拖动时仍会立即显示当前位置。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Improved background artwork loading and transitions in the Home and server carousels.
-- Refined the details page layout. Click a genre in the metadata line to browse more titles.
-- Use subtitles found by subtitle plug-ins as the secondary subtitle track.
-- Updated the Pro page to make benefits and subscription options easier to browse.
+- The player can use intro and credits markers from Jellyfin and fnOS Media to offer skip controls.
+- Improved episode identification in fnOS Media’s Continue Watching and metadata matching for movies and shows.
+- Improved responsiveness when resuming from Continue Watching or choosing a playback source.
+- The progress bar updates less often during playback and still responds immediately when you scrub.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.72-macos/EplayerX-1.2.72-168-macOS-Apple-Silicon.zip" sparkle:edSignature="Ub3HFdoEjlT4yokevjwh+jU3muLWOHyrqBqGzHfUnyhtsLEjdhk6I35vSY7ndyn+0xGYx1YV3Pg0Tt2Fw5p9Bg==" length="69870410" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.73-macos/EplayerX-1.2.73-170-macOS-Apple-Silicon.zip" sparkle:edSignature="Ofglggn4UkXuwSQyUbef27nA8rrTa6QDoIEkFeIpFlCRAu2LaoHiusyILgnzOM3EeX+hPSpwp3MipEmvWxrFAw==" length="69886498" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: GNi1vK2MDVUusFEKc5jegpzDpWGkkHSr8Bstl/sAl9rjx/IPVrIuWXdiXWmxIK5aMKy9iBqO9ckDI2kXRDnRDg==
-length: 1895
+edSignature: mUnM00DXa1sUrMCoiu57nq1vX15YR8OUhA9zHBrEqE+TFkT09pZpQscQyDZ9jNqahWovrKfy+xf69TI5hZKXBg==
+length: 2029
 -->
