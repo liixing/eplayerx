@@ -4,37 +4,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.74</title>
-      <pubDate>Wed, 02 Dec 2026 11:01:51 GMT</pubDate>
-      <sparkle:version>173</sparkle:version>
-      <sparkle:shortVersionString>1.2.74</sparkle:shortVersionString>
+      <title>EplayerX 1.2.75</title>
+      <pubDate>Wed, 02 Dec 2026 16:45:55 GMT</pubDate>
+      <sparkle:version>175</sparkle:version>
+      <sparkle:shortVersionString>1.2.75</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 在设置中登录 EplayerX 账号，可在使用同一账号的设备间同步媒体库来源和继续观看进度，也可以用手机扫码登录。
-- 首页和服务器首页支持按 ⌘R 刷新。刷新时会先显示可用内容，合集封面随后补齐。
-- 手动刷新会重新获取「继续观看」的进度和剧集资料。
-- 改善设置中的 Trakt 登录流程，登录后会显示账号名称与头像。
-- 可以从 Mac 的播放遥控菜单取消已配对的手机。
-- 修复 Plex 剧集有时显示剧集系列海报的问题，优先使用单集剧照。
+- 在网盘影片或剧集详情页刷新时，会重新扫描相关目录，把新增文件补进播放资源列表。
+- 改善百度网盘和光芽网盘对 ISO 文件的识别，使用原始文件作为播放来源。
+- 改善 YouTube 预告片加载，在播放链接快到期时提前更新，手动播放时可重试上次未能加载的预告片。
+- 改善原生播放模式下切换播放源，以及跳转后的 PGS 字幕恢复。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Sign in to your EplayerX account in Settings to sync library sources and Continue Watching progress across devices that use the same account. You can also sign in by scanning a QR code with your phone.
-- Press ⌘R to refresh Home or a server’s home page. Available content appears first, and collection artwork fills in as it loads.
-- Refreshing manually fetches the latest Continue Watching progress and episode details.
-- Trakt sign-in is easier to access in Settings, where you can see your account name and avatar after signing in.
-- You can unpair a phone from your Mac’s Playback Remote menu.
-- Plex episodes now prefer their own stills for artwork.
+- Refreshing a movie or series from a cloud library now rescans its folders and adds new files to the playback sources.
+- Improved ISO file detection for Baidu Netdisk and Guangya Drive. ISO files use the original file for playback.
+- YouTube trailers now refresh expiring playback links sooner. Starting a trailer manually can retry a previous loading failure.
+- Improved source switching and PGS subtitle recovery after seeking in native playback.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.74-macos/EplayerX-1.2.74-173-macOS-Apple-Silicon.zip" sparkle:edSignature="eHSGwlyTeykWJTBpl1W5db8l0Y8cuOXVN75aLvhH0Aeke1UP5a706299XIEoBQmER/R6ivoFfRCmq9WWRhH8CA==" length="70142141" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.75-macos/EplayerX-1.2.75-175-macOS-Apple-Silicon.zip" sparkle:edSignature="4vwxC4GB7CxdN9+UlFSKAp9O8ESbMalvvv66jFP8hz9531x6lwx9ZE4pH6Z3QzIpfMWJ2sykidh2dYK+HURvDg==" length="70142495" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 37HtYyKb5xTFcUbt4yIn4SgaTDD/SCVGVa6HOywhRi/XX+FtCFhGK9pFns4hhsxwboVI+Az4Q3cDsUz0g39wAw==
-length: 2475
+edSignature: o8uLSSeaXf2xCgThkG3LIHN2dJf/p0HrjntFOBjeHyTWJ/1UTrol9XfkgyHcB2IYk1OpLOwl4jvflUWothv8CA==
+length: 2121
 -->
