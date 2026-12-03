@@ -4,33 +4,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.75</title>
-      <pubDate>Wed, 02 Dec 2026 16:45:55 GMT</pubDate>
-      <sparkle:version>175</sparkle:version>
-      <sparkle:shortVersionString>1.2.75</sparkle:shortVersionString>
+      <title>EplayerX 1.2.76</title>
+      <pubDate>Thu, 03 Dec 2026 06:26:17 GMT</pubDate>
+      <sparkle:version>177</sparkle:version>
+      <sparkle:shortVersionString>1.2.76</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 在网盘影片或剧集详情页刷新时，会重新扫描相关目录，把新增文件补进播放资源列表。
-- 改善百度网盘和光芽网盘对 ISO 文件的识别，使用原始文件作为播放来源。
-- 改善 YouTube 预告片加载，在播放链接快到期时提前更新，手动播放时可重试上次未能加载的预告片。
-- 改善原生播放模式下切换播放源，以及跳转后的 PGS 字幕恢复。
+- 修复 EplayerX 账户同步连接中断时，应用可能意外退出的问题。
+- 「继续观看」可从 Trakt 载入最多 50 条待看剧集和 50 条播放进度，方便找回较早观看的内容。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Refreshing a movie or series from a cloud library now rescans its folders and adds new files to the playback sources.
-- Improved ISO file detection for Baidu Netdisk and Guangya Drive. ISO files use the original file for playback.
-- YouTube trailers now refresh expiring playback links sooner. Starting a trailer manually can retry a previous loading failure.
-- Improved source switching and PGS subtitle recovery after seeking in native playback.
+- Fixed a crash that could occur when the EplayerX account sync connection was interrupted.
+- Continue Watching can now load up to 50 upcoming episodes and 50 playback progress entries from Trakt, making it easier to pick up older titles.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.75-macos/EplayerX-1.2.75-175-macOS-Apple-Silicon.zip" sparkle:edSignature="4vwxC4GB7CxdN9+UlFSKAp9O8ESbMalvvv66jFP8hz9531x6lwx9ZE4pH6Z3QzIpfMWJ2sykidh2dYK+HURvDg==" length="70142495" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.76-macos/EplayerX-1.2.76-177-macOS-Apple-Silicon.zip" sparkle:edSignature="IJ9RjMvVRCD9hq3+XSfPPq/WcX6Ge360/AL8CHOQtChSK7HUz/8l6zCOZZuIi+TD8npElqVZr+bMMRsoR+KyBw==" length="70142637" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: o8uLSSeaXf2xCgThkG3LIHN2dJf/p0HrjntFOBjeHyTWJ/1UTrol9XfkgyHcB2IYk1OpLOwl4jvflUWothv8CA==
-length: 2121
+edSignature: MGM1h3JPPuNCciw7XENRLZAuj8/34lDzz8zGHZ0u9u4PL9Mni7dNtdwtNQGrO4xQDYSyGwL1e3viESkLUWI6Aw==
+length: 1679
 -->
