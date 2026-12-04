@@ -4,33 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.77</title>
-      <pubDate>Thu, 03 Dec 2026 11:17:54 GMT</pubDate>
-      <sparkle:version>178</sparkle:version>
-      <sparkle:shortVersionString>1.2.77</sparkle:shortVersionString>
+      <title>EplayerX 1.2.78</title>
+      <pubDate>Fri, 04 Dec 2026 05:09:55 GMT</pubDate>
+      <sparkle:version>179</sparkle:version>
+      <sparkle:shortVersionString>1.2.78</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 改善蓝光 ISO 播放的稳定性，遇到短暂读取失败时可从中断处继续读取。
-- 修复打开媒体服务器剧集详情时，已选剧集有时没有滚动到可见位置的问题。
-- 改善 TMDB 片名标志的回退机制。首选语言和原始语言的标志缺失时，如果有其他可用标志，仍可显示。
-- 修复 EplayerX 账户同步可能把设备上暂时缺失的片源误判为已删除的问题。
+- 修复通过 EplayerX 账户同步的「继续观看」有时缺少封面的问题，并在同一剧集的记录之间补全可用的海报和背景图。
+- 从「继续观看」移除仅由 EplayerX 账户保存的记录时，媒体服务器上的观看记录会保留。
+- 改善 Silo 影片和剧集与 TMDB 资料的匹配。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Improved Blu-ray ISO playback stability by resuming reads after brief interruptions.
-- Fixed an issue that could leave the selected episode offscreen when opening a media server series.
-- Improved TMDB title logo fallback so an available logo can still appear when the preferred and original languages have none.
-- Fixed an EplayerX account sync issue that could treat sources temporarily missing from a device as deleted.
+- Fixed missing artwork on Continue Watching cards synced through your EplayerX account. Matching records for the same episode can now fill in missing poster and backdrop images.
+- Removing an account-only Continue Watching entry now leaves the media server's entry in place.
+- Improved matching between Silo movies and series and their TMDB metadata.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.77-macos/EplayerX-1.2.77-178-macOS-Intel.zip" sparkle:edSignature="0tt8xYIetqpZ8WnIJ6ZrJKA3O6gSUQS0wUnQmpCo2JLxiu6N4jYXSLvuk8vOkxVfXThaBc3dT5wfmDMSE6kLAQ==" length="74823731" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.78-macos/EplayerX-1.2.78-179-macOS-Intel.zip" sparkle:edSignature="LQX9+/kDIADd1bPntHdPxyc8TZoZrGJQQkcoR+GYG3biXl74kQ1YrpZwhOAtbNv2wkBDva7MgVeu7d2s4n9LAA==" length="74824549" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ZF3ohY8LnAFa7SFEB9uOfrxPnp/pbUtSEpCpKG8r9pkYDlD7LqdXgsJgRJ4zMfWsluFmSAWG0IxriJDiX9puDg==
-length: 2079
+edSignature: YcpxgLhy3K+GjEn5BpwoSdSM8zvVeki2qz3M81sCBJ6e+B1jGZqm9S8R2Py6wDAMeUYHPztEwyUSe79kt4mDDw==
+length: 1897
 -->
