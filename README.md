@@ -6,12 +6,12 @@ EplayerX 的公开反馈与 macOS 下载仓库。
 
 ## macOS 下载
 
-当前版本：[**1.2.78**](https://github.com/liixing/eplayerx/releases/tag/v1.2.78-macos)，需要 **macOS 12.0 或更高版本**。
+当前版本：[**1.2.79**](https://github.com/liixing/eplayerx/releases/tag/v1.2.79-macos)，需要 **macOS 12.0 或更高版本**。
 
 | Mac 芯片 | 下载 |
 | --- | --- |
-| Apple Silicon（M 系列） | [下载 Apple Silicon 版](https://github.com/liixing/eplayerx/releases/download/v1.2.78-macos/EplayerX-1.2.78-179-macOS-Apple-Silicon.zip) |
-| Intel | [下载 Intel 版](https://github.com/liixing/eplayerx/releases/download/v1.2.78-macos/EplayerX-1.2.78-179-macOS-Intel.zip) |
+| Apple Silicon（M 系列） | [下载 Apple Silicon 版](https://github.com/liixing/eplayerx/releases/download/v1.2.79-macos/EplayerX-1.2.79-180-macOS-Apple-Silicon.zip) |
+| Intel | [下载 Intel 版](https://github.com/liixing/eplayerx/releases/download/v1.2.79-macos/EplayerX-1.2.79-180-macOS-Intel.zip) |
 
 在屏幕左上角选择 ** → 关于本机**，查看「芯片」或「处理器」，再选择对应版本。
 
@@ -21,12 +21,12 @@ EplayerX 的公开反馈与 macOS 下载仓库。
 
 ### SHA-256 校验值
 
-[下载校验文件](https://github.com/liixing/eplayerx/releases/download/v1.2.78-macos/SHA256SUMS.txt)
+[下载校验文件](https://github.com/liixing/eplayerx/releases/download/v1.2.79-macos/SHA256SUMS.txt)
 
 | Mac 芯片 | SHA-256 |
 | --- | --- |
-| Apple Silicon | `a21225f2465681d2a24574cd1cc32e7aa66bc4b9fd7075dbfcd28eaeae7b2e9a` |
-| Intel | `f5c39a9c190c14051ac670ecc11b6349c8811d960b846fcf473345b604f86125` |
+| Apple Silicon | `34abe99f262704b2ac1ed2f8d34870a2583e7a9637940c29ad9f83630b3b32f8` |
+| Intel | `485080702799ddeb57085de99c4c38119a177147be4b5bca9de62d76c68a94e2` |
 
 ## 已购用户从商店版切换
 

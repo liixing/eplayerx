@@ -6,12 +6,12 @@ The public hub for EplayerX feedback and macOS downloads.
 
 ## Download for macOS
 
-Current version: [**1.2.78**](https://github.com/liixing/eplayerx/releases/tag/v1.2.78-macos). Requires **macOS 12.0 or later**.
+Current version: [**1.2.79**](https://github.com/liixing/eplayerx/releases/tag/v1.2.79-macos). Requires **macOS 12.0 or later**.
 
 | Mac processor | Download |
 | --- | --- |
-| Apple Silicon (M-series) | [Download for Apple Silicon](https://github.com/liixing/eplayerx/releases/download/v1.2.78-macos/EplayerX-1.2.78-179-macOS-Apple-Silicon.zip) |
-| Intel | [Download for Intel](https://github.com/liixing/eplayerx/releases/download/v1.2.78-macos/EplayerX-1.2.78-179-macOS-Intel.zip) |
+| Apple Silicon (M-series) | [Download for Apple Silicon](https://github.com/liixing/eplayerx/releases/download/v1.2.79-macos/EplayerX-1.2.79-180-macOS-Apple-Silicon.zip) |
+| Intel | [Download for Intel](https://github.com/liixing/eplayerx/releases/download/v1.2.79-macos/EplayerX-1.2.79-180-macOS-Intel.zip) |
 
 Choose ** → About This Mac** in the top-left corner of your screen and check the Chip or Processor field to select the right download.
 
@@ -21,12 +21,12 @@ Installer downloads are available only for the latest version. Older releases re
 
 ### SHA-256 checksums
 
-[Download checksum file](https://github.com/liixing/eplayerx/releases/download/v1.2.78-macos/SHA256SUMS.txt)
+[Download checksum file](https://github.com/liixing/eplayerx/releases/download/v1.2.79-macos/SHA256SUMS.txt)
 
 | Mac processor | SHA-256 |
 | --- | --- |
-| Apple Silicon | `a21225f2465681d2a24574cd1cc32e7aa66bc4b9fd7075dbfcd28eaeae7b2e9a` |
-| Intel | `f5c39a9c190c14051ac670ecc11b6349c8811d960b846fcf473345b604f86125` |
+| Apple Silicon | `34abe99f262704b2ac1ed2f8d34870a2583e7a9637940c29ad9f83630b3b32f8` |
+| Intel | `485080702799ddeb57085de99c4c38119a177147be4b5bca9de62d76c68a94e2` |
 
 ## Switching from the App Store version
 
