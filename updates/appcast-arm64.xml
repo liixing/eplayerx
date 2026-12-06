@@ -4,35 +4,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.79</title>
-      <pubDate>Sat, 05 Dec 2026 16:13:42 GMT</pubDate>
-      <sparkle:version>180</sparkle:version>
-      <sparkle:shortVersionString>1.2.79</sparkle:shortVersionString>
+      <title>EplayerX 1.2.80</title>
+      <pubDate>Sun, 06 Dec 2026 03:53:16 GMT</pubDate>
+      <sparkle:version>181</sparkle:version>
+      <sparkle:shortVersionString>1.2.80</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 繁体中文新增「台湾」和「港澳」选项，影视资料和分级优先使用所选地区的内容。
-- 改善 Plex 连接。应用会验证线路是否连到正确的服务器，并优先尝试局域网连接。
-- 支持手动刷新「继续观看」列表和探索页的「继续观看」，更快看到最新播放进度。
-- 改善跳转播放后 PGS 字幕的恢复，以及播放中断后的恢复表现。
-- 改善 EplayerX 登录和资料同步，修复切换账户后可能显示上一账户媒体服务器的问题。
+- 影视详情页现在会显示出品国家或地区。点击名称即可浏览同一国家或地区的影视作品。
+- 改善蓝光 ISO 和 BDMV 播放，包括嵌套 ISO、正片识别，以及有无声片头或仅有画面片尾的光盘。
+- 改善部分蓝光光盘的续播和跳转，以及片段损坏后的播放恢复。
+- 修复部分自定义徽标包中分辨率徽标的排序。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Added separate Traditional Chinese options for Taiwan and Hong Kong/Macao, with regional preferences for media metadata and content ratings.
-- Improved Plex connections. EplayerX verifies the server's identity and prefers a working local connection.
-- Added manual refresh to the Continue Watching list and the Continue Watching tab in Explore, so you can fetch the latest progress.
-- Improved PGS subtitle recovery after seeking and playback recovery after interruptions.
-- Improved sign-in and library sync. Switching EplayerX accounts now refreshes the server list for the active account.
+- Movie and series details now show the country or region of origin. Click it to browse more titles from that country or region.
+- Improved Blu-ray ISO and BDMV playback, including nested ISO images, main-feature selection, and discs with silent intros or video-only endings.
+- Improved resume, seeking, and playback recovery on certain Blu-ray discs with damaged segments.
+- Fixed the order of resolution badges in some custom badge packs.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.79-macos/EplayerX-1.2.79-180-macOS-Apple-Silicon.zip" sparkle:edSignature="C4jCTZQSEwAjFj6hkBKXYWgLn6pmmUdqynrA1NwrsVwyczsJ91vU/wEsbUYKzV2uMrEsczAHubxgdgeHmfmTCA==" length="70256557" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.80-macos/EplayerX-1.2.80-181-macOS-Apple-Silicon.zip" sparkle:edSignature="u4G42CJHzbuS/kUthg3qaCbwcNKk8EApInAL3SpZkTqUiABsSlsyR17QntU5hz91/TR82uvY701tdxfkTv1wAA==" length="70314997" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dHCOVBlQXbU2UuAh/dW0aZjbEG/h0kbsOm2CouxfWqwkEnm8Fv982waYTwxkbWPrq1RtTArhKBO8uZ7G2VFXAw==
-length: 2363
+edSignature: Ok5Smd8kBjNF9dECgOfPA6RAU6+hbmLkOtxBenchKKuGcuz7rAjeEP0L5itN1QQ52DnzOP5wi/nhos1CKh5FCg==
+length: 2066
 -->
