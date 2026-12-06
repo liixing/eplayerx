@@ -4,33 +4,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.80</title>
-      <pubDate>Sun, 06 Dec 2026 03:53:17 GMT</pubDate>
-      <sparkle:version>181</sparkle:version>
-      <sparkle:shortVersionString>1.2.80</sparkle:shortVersionString>
+      <title>EplayerX 1.2.81</title>
+      <pubDate>Sun, 06 Dec 2026 08:40:03 GMT</pubDate>
+      <sparkle:version>182</sparkle:version>
+      <sparkle:shortVersionString>1.2.81</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 影视详情页现在会显示出品国家或地区。点击名称即可浏览同一国家或地区的影视作品。
-- 改善蓝光 ISO 和 BDMV 播放，包括嵌套 ISO、正片识别，以及有无声片头或仅有画面片尾的光盘。
-- 改善部分蓝光光盘的续播和跳转，以及片段损坏后的播放恢复。
-- 修复部分自定义徽标包中分辨率徽标的排序。
+- 媒体服务器的影视详情页现在也会显示出品国家或地区。点击可识别的地区名称，可以浏览当地作品。
+- 改善剧集的资源状态显示。已从网盘、网络共享或下载中找到资源的剧集会标记为可播放，媒体库加载期间也会减少误显示为无资源的情况。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Movie and series details now show the country or region of origin. Click it to browse more titles from that country or region.
-- Improved Blu-ray ISO and BDMV playback, including nested ISO images, main-feature selection, and discs with silent intros or video-only endings.
-- Improved resume, seeking, and playback recovery on certain Blu-ray discs with damaged segments.
-- Fixed the order of resolution badges in some custom badge packs.
+- Media server movie and series details now show the country or region of origin. Click a recognized region to discover more titles from there.
+- Improved episode availability. Episodes with files from cloud drives, network shares, or downloads are marked as playable, and episodes are less likely to appear unavailable while the library is loading.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.80-macos/EplayerX-1.2.80-181-macOS-Intel.zip" sparkle:edSignature="0d7WV+xly/ckq2NzwYmMpjtTaxgU15ESbF3GBiPle9WXdalw0doFh9G7RhIoVJD6G4ZatAe3gcVN03SKup8eBA==" length="75005468" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.81-macos/EplayerX-1.2.81-182-macOS-Intel.zip" sparkle:edSignature="p9ZcCSMdf43o1b5KLUlftLZi+JiY3s5Vfk4fehBt2BpbMJjVA7XAk+IcA/u7fXBlT/6uIFA/b1EJjxDMrl0vBA==" length="75009058" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: JuJqJe9g9fH73fqWSVYhFAToJpOnZQx74HWbUgQTwcbzEyulHC1K/VPvua4kzOpy4dZlOPSQVGOG24V8XLOIDg==
-length: 2050
+edSignature: XS8BBnY9a8yhf2zXWMWH2O9cjwL5NBSLfzdocI9CdweAbyoAJn4BZJGHfOoSiWfXJcLmozdq2z7GYZtQ8S7ZBQ==
+length: 1890
 -->
