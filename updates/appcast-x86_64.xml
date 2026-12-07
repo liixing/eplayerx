@@ -4,29 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.81</title>
-      <pubDate>Sun, 06 Dec 2026 08:40:03 GMT</pubDate>
-      <sparkle:version>182</sparkle:version>
-      <sparkle:shortVersionString>1.2.81</sparkle:shortVersionString>
+      <title>EplayerX 1.2.82</title>
+      <pubDate>Mon, 07 Dec 2026 00:07:05 GMT</pubDate>
+      <sparkle:version>183</sparkle:version>
+      <sparkle:shortVersionString>1.2.82</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 媒体服务器的影视详情页现在也会显示出品国家或地区。点击可识别的地区名称，可以浏览当地作品。
-- 改善剧集的资源状态显示。已从网盘、网络共享或下载中找到资源的剧集会标记为可播放，媒体库加载期间也会减少误显示为无资源的情况。
+- 自动选择播放版本时，会参考动态范围、首选字幕或双语字幕设置，并沿用已记住的播放版本。
+- 媒体服务器缺少出品地区时，详情页可以用 TMDB 资料补全。
+- 改善杜比视界 P7 FEL 的播放启动和画面合成。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Media server movie and series details now show the country or region of origin. Click a recognized region to discover more titles from there.
-- Improved episode availability. Episodes with files from cloud drives, network shares, or downloads are marked as playable, and episodes are less likely to appear unavailable while the library is loading.
+- Automatic version selection now considers dynamic range, preferred subtitles, and bilingual subtitles while preserving your remembered playback version.
+- Media server details can fill in missing countries or regions of origin from TMDB.
+- Improved playback startup and frame composition for Dolby Vision P7 FEL.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.81-macos/EplayerX-1.2.81-182-macOS-Intel.zip" sparkle:edSignature="p9ZcCSMdf43o1b5KLUlftLZi+JiY3s5Vfk4fehBt2BpbMJjVA7XAk+IcA/u7fXBlT/6uIFA/b1EJjxDMrl0vBA==" length="75009058" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.82-macos/EplayerX-1.2.82-183-macOS-Intel.zip" sparkle:edSignature="12r0QJ4MvHpkn9gCfKgDXKYI1/pyOHK1lqbcUAcDBaI8JkA3+l8mdyonq6NU7Rc90WTogHHFwUOWa7sRn3ASAQ==" length="75031446" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: XS8BBnY9a8yhf2zXWMWH2O9cjwL5NBSLfzdocI9CdweAbyoAJn4BZJGHfOoSiWfXJcLmozdq2z7GYZtQ8S7ZBQ==
-length: 1890
+edSignature: TwI7rQb5dhBExq6oKfk0snf0kxQpX1Wdym/92hw9EviyaiRhiCwhmr9b8rRD/b2iVzrGSRd5c3aFdOJmel8CDQ==
+length: 1800
 -->
