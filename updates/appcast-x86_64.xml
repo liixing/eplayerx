@@ -4,31 +4,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.82</title>
-      <pubDate>Mon, 07 Dec 2026 00:07:05 GMT</pubDate>
-      <sparkle:version>183</sparkle:version>
-      <sparkle:shortVersionString>1.2.82</sparkle:shortVersionString>
+      <title>EplayerX 1.2.83</title>
+      <pubDate>Mon, 07 Dec 2026 14:50:59 GMT</pubDate>
+      <sparkle:version>185</sparkle:version>
+      <sparkle:shortVersionString>1.2.83</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 自动选择播放版本时，会参考动态范围、首选字幕或双语字幕设置，并沿用已记住的播放版本。
-- 媒体服务器缺少出品地区时，详情页可以用 TMDB 资料补全。
-- 改善杜比视界 P7 FEL 的播放启动和画面合成。
+- 改善百度网盘和光芽网盘的登录续期。iCloud 暂时不可用时，只要本机登录仍有效，就能继续浏览、下载和播放。
+- 修复部分 Plex、Silo 和飞牛影视服务器在全局搜索中无法返回结果的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Automatic version selection now considers dynamic range, preferred subtitles, and bilingual subtitles while preserving your remembered playback version.
-- Media server details can fill in missing countries or regions of origin from TMDB.
-- Improved playback startup and frame composition for Dolby Vision P7 FEL.
+- Improved sign-in renewal for Baidu Drive and Guangya Drive. When iCloud is temporarily unavailable, you can keep browsing, downloading, and playing with a valid sign-in on this Mac.
+- Fixed global search failing to return results from some Plex, Silo, and fnOS media servers.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.82-macos/EplayerX-1.2.82-183-macOS-Intel.zip" sparkle:edSignature="12r0QJ4MvHpkn9gCfKgDXKYI1/pyOHK1lqbcUAcDBaI8JkA3+l8mdyonq6NU7Rc90WTogHHFwUOWa7sRn3ASAQ==" length="75031446" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.83-macos/EplayerX-1.2.83-185-macOS-Intel.zip" sparkle:edSignature="oRej7+EXhQyEGctwXmi+a0b5x2qnexOgA5phWxR5mjoemGVh85KgEeGFnYvcF/Sy9oeqwb4uQVFg+KD2pimeCQ==" length="75031604" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: TwI7rQb5dhBExq6oKfk0snf0kxQpX1Wdym/92hw9EviyaiRhiCwhmr9b8rRD/b2iVzrGSRd5c3aFdOJmel8CDQ==
-length: 1800
+edSignature: ZYIeh4YdAt9qB5u97q2s81elkPZvbu3h1jXUHSp/ft4CUA3uxTQvhUOOAcsv54tVEV63Mfp+ttXM276AZ8sYAA==
+length: 1742
 -->
