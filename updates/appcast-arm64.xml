@@ -4,29 +4,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.83</title>
-      <pubDate>Mon, 07 Dec 2026 14:50:58 GMT</pubDate>
-      <sparkle:version>185</sparkle:version>
-      <sparkle:shortVersionString>1.2.83</sparkle:shortVersionString>
+      <title>EplayerX 1.2.84</title>
+      <pubDate>Tue, 08 Dec 2026 03:36:13 GMT</pubDate>
+      <sparkle:version>186</sparkle:version>
+      <sparkle:shortVersionString>1.2.84</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 改善百度网盘和光芽网盘的登录续期。iCloud 暂时不可用时，只要本机登录仍有效，就能继续浏览、下载和播放。
-- 修复部分 Plex、Silo 和飞牛影视服务器在全局搜索中无法返回结果的问题。
+- 媒体服务器的合集列表支持按电影和剧集筛选。
+- 打开合集后，可以按评分、年份或名称等条件对其中的影片和剧集排序。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Improved sign-in renewal for Baidu Drive and Guangya Drive. When iCloud is temporarily unavailable, you can keep browsing, downloading, and playing with a valid sign-in on this Mac.
-- Fixed global search failing to return results from some Plex, Silo, and fnOS media servers.
+- Filter media server collections by movies or TV series.
+- Sort the movies and series inside a collection by rating, year, name, and more.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.83-macos/EplayerX-1.2.83-185-macOS-Apple-Silicon.zip" sparkle:edSignature="8Gh0QDl5KMYFQeZvsY6LxzLH1Ds1GkZ+e7gOI6eg2/2+WIX8f/7zGrpGUpqDdEhxbMoGKCTRgf0Ih/i8BN+vDA==" length="70345620" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.84-macos/EplayerX-1.2.84-186-macOS-Apple-Silicon.zip" sparkle:edSignature="yPZ2i+UGfHZeBnLDD+eL0MtygQxK3wa0f84H7KmuU40MxJEnzWUd6FuHf4EBIea7T5qO5cW+mbfEF7Z5xGmTBg==" length="70355830" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dLDTVCva8e2v1OBvnxosbkx8/RejSBZl4FGy2HQkLN/r1gohmKCoaTxcrXUh8dnz6NWbwRCl6nuNbwfMukUpBQ==
-length: 1758
+edSignature: DuKaP53oOiqU+elnm4uN1fpuDv82HNs3MobJEpyXA2pqAtiLNOGwIHbtAIeL3cv5K8TAmkUGj8arUtlWeVxgCg==
+length: 1534
 -->
