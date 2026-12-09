@@ -4,29 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.84</title>
-      <pubDate>Tue, 08 Dec 2026 03:36:13 GMT</pubDate>
-      <sparkle:version>186</sparkle:version>
-      <sparkle:shortVersionString>1.2.84</sparkle:shortVersionString>
+      <title>EplayerX 1.2.85</title>
+      <pubDate>Wed, 09 Dec 2026 16:23:05 GMT</pubDate>
+      <sparkle:version>188</sparkle:version>
+      <sparkle:shortVersionString>1.2.85</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 媒体服务器的合集列表支持按电影和剧集筛选。
-- 打开合集后，可以按评分、年份或名称等条件对其中的影片和剧集排序。
+- 媒体规格徽章改为默认开启内置徽章包，无需额外解锁即可在详情页和播放器中查看分辨率、HDR/杜比视界、音轨与帧率等标签，也继续支持在设置中切换自定义徽章包。
+- 优化 Emby/Jellyfin 续播与详情页起播速度，改善在线播放缓存复用与拖动进度条时的响应。
+- 优化播放时的窗口合成与资源释放，并提升首页、详情页和媒体库浏览的流畅度与内存表现。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Filter media server collections by movies or TV series.
-- Sort the movies and series inside a collection by rating, year, name, and more.
+- Stream quality badges are now enabled by default with a built-in badge pack—no unlock required—showing resolution, HDR/Dolby Vision, audio, and frame rate across detail pages and the player, while still supporting custom badge packs in Settings.
+- Faster playback startup for Emby/Jellyfin resume and detail pages, with improved online cache reuse and scrubbing responsiveness.
+- Lower playback idle overhead and cleaner resource teardown, plus smoother browsing and reduced memory usage across Home, detail pages, and media libraries.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.84-macos/EplayerX-1.2.84-186-macOS-Apple-Silicon.zip" sparkle:edSignature="yPZ2i+UGfHZeBnLDD+eL0MtygQxK3wa0f84H7KmuU40MxJEnzWUd6FuHf4EBIea7T5qO5cW+mbfEF7Z5xGmTBg==" length="70355830" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.85-macos/EplayerX-1.2.85-188-macOS-Apple-Silicon.zip" sparkle:edSignature="9OENO/8OEYd9Ixyx9ITFW/6S+BsgrOTm1slzBTjVTuTdvJoZYuUsa7DH1LoJfkwAPVISbLo/L5qn7itMnPYVBQ==" length="70362871" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: DuKaP53oOiqU+elnm4uN1fpuDv82HNs3MobJEpyXA2pqAtiLNOGwIHbtAIeL3cv5K8TAmkUGj8arUtlWeVxgCg==
-length: 1534
+edSignature: qmaG47G5O/KfLSlb/mEIWe0OwjiCd6TTlrjCoqyZbCWnGF3DXJ0i2wyau0d0XVJWtNArOG25LMwTfQu2+JLsAg==
+length: 2243
 -->
