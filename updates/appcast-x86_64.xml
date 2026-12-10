@@ -4,31 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.85</title>
-      <pubDate>Wed, 09 Dec 2026 16:23:05 GMT</pubDate>
-      <sparkle:version>188</sparkle:version>
-      <sparkle:shortVersionString>1.2.85</sparkle:shortVersionString>
+      <title>EplayerX 1.2.86</title>
+      <pubDate>Thu, 10 Dec 2026 07:55:27 GMT</pubDate>
+      <sparkle:version>190</sparkle:version>
+      <sparkle:shortVersionString>1.2.86</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 媒体规格徽章改为默认开启内置徽章包，无需额外解锁即可在详情页和播放器中查看分辨率、HDR/杜比视界、音轨与帧率等标签，也继续支持在设置中切换自定义徽章包。
-- 优化 Emby/Jellyfin 续播与详情页起播速度，改善在线播放缓存复用与拖动进度条时的响应。
-- 优化播放时的窗口合成与资源释放，并提升首页、详情页和媒体库浏览的流畅度与内存表现。
+- 修复播放器窗口边缘、标题栏或控件区域的三指拖动手势冲突，缩放窗口或使用系统三指拖动时不再误触窗口移动。
+- 改进网盘与刮削媒体库搜索：支持同时匹配作品原名、显示名、解析名与文件名，海报墙视图的搜索体验更顺畅。
+- 修复跨时区下 Trakt「今日更新」与日历窗口可能漏掉早晚剧集及跨日缓存未及时刷新的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Stream quality badges are now enabled by default with a built-in badge pack—no unlock required—showing resolution, HDR/Dolby Vision, audio, and frame rate across detail pages and the player, while still supporting custom badge packs in Settings.
-- Faster playback startup for Emby/Jellyfin resume and detail pages, with improved online cache reuse and scrubbing responsiveness.
-- Lower playback idle overhead and cleaner resource teardown, plus smoother browsing and reduced memory usage across Home, detail pages, and media libraries.
+- Fixed three-finger drag gestures interfering with resizing or moving the player window from edges, corners, the title bar, or controls.
+- Improved cloud drive and scraped media library search to also match original titles, display titles, parsed titles, and file names, with smoother search handling in poster wall view.
+- Fixed Trakt "Today's Updates" and calendar date-range handling across non-UTC time zones so early/late episodes aren't missed and daily cache refreshes reliably.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.85-macos/EplayerX-1.2.85-188-macOS-Intel.zip" sparkle:edSignature="9OMCpgl9OYCvUa5re+14OQaOE+z3trgO8YWFxWe33IgeFB+BPyKMAfw0Uj2moOpfxDhRef+4Zt92jYldyCM7BA==" length="75067832" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.86-macos/EplayerX-1.2.86-190-macOS-Intel.zip" sparkle:edSignature="AlW3OYIa4F80NKTIsMEBMdArpXo6iK9qZZl+Xmsb7vDjCHDW/ppgIIleuoOnriBYKI79+fPr0epPo8pBxjvdCQ==" length="75074295" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lm4eZuUFl44ewwCezCkYyMewiKqIr8OTwUaDtt+J6epqyuOKJUr3gM+hlKFh/S+RkD6Tx3JOHDNnDkgAdGuKCw==
-length: 2227
+edSignature: Th07xi27gGxELLek4Jm+sMgyZ9mg90S1+fmhO+cm7hHzBjKbDjWCe0XhUEaRAGpm3uoyJQM3dsHlh6qgaDPxDw==
+length: 2135
 -->
