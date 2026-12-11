@@ -4,31 +4,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.87</title>
-      <pubDate>Fri, 11 Dec 2026 07:27:50 GMT</pubDate>
-      <sparkle:version>192</sparkle:version>
-      <sparkle:shortVersionString>1.2.87</sparkle:shortVersionString>
+      <title>EplayerX 1.2.88</title>
+      <pubDate>Fri, 11 Dec 2026 09:33:54 GMT</pubDate>
+      <sparkle:version>194</sparkle:version>
+      <sparkle:shortVersionString>1.2.88</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 优化在线视频起播速度：并行预取媒体文件尾部索引（如 MKV Cues/章节及 MP4 尾部 moov），并在探测时复用首条 HTTP 连接，减少额外重连延迟。
-- 优化杜比视界 Profile 7（FEL/MEL）Metal 合成管线与帧缓冲池管理，降低播放时的 GPU 与内存占用。
-- 统一内置媒体流徽章包显示名称，并完善播放器标题显示偏好的 iCloud 同步支持。
+- 修复 TrueHD 等音轨在转码播放、跳转或续播时可能出现的音画不同步问题：以首个有效解码帧对齐时间戳，并在遇到解码缺口时自动重新同步，保持音画稳定对齐。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Improved online playback startup speed by prefetching tail metadata (such as MKV Cues/Chapters and tail MP4 `moov` atoms) in parallel and preserving the initial HTTP connection to avoid extra reconnects.
-- Optimized the Dolby Vision Profile 7 (FEL/MEL) Metal compositing pipeline and frame buffer pool to reduce GPU and memory overhead during playback.
-- Unified built-in stream badge pack naming and added iCloud sync support for player title display preferences.
+- Fixed audio/video sync drift when transcoding audio tracks (such as TrueHD) during playback, seeking, or resume by anchoring timestamps to the first decoded frame and resynchronizing across decode gaps.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.87-macos/EplayerX-1.2.87-192-macOS-Intel.zip" sparkle:edSignature="NdfoNNaFraVkB0+IXXAPHend0obGL3MJkmoffw1lttpCAB0CdhIGKNB9pb8x6c7xlPENaMBu1bR/BeJACd/GAA==" length="75081383" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.88-macos/EplayerX-1.2.88-194-macOS-Intel.zip" sparkle:edSignature="T9Uw9EDacdTB7VIJ6ONwVO6EOF8PVMqpPOPDfPpBTJsUSaMEVfCIeZ3m2mviOMO8iRvjy3+T+whIuL0yNFvnBg==" length="75083739" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ys/uudV2kv4pa1cHAe+8Pf/UJyI1rMp835MkaI1TD0pPpYWGT6RH40IL8hQ17H1ZRCJOKcp78Rdsf3kibRLeAg==
-length: 2105
+edSignature: 54aE7Lo2Ji4X7WVDh9drSPda3s60SprHdMAYGIui14ghjhUmyQoe2e4TtVV6+6eWEbpc2Esmd5HjYufFKgxiAg==
+length: 1636
 -->
