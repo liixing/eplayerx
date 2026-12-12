@@ -4,31 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.90</title>
-      <pubDate>Sat, 12 Dec 2026 08:02:04 GMT</pubDate>
-      <sparkle:version>198</sparkle:version>
-      <sparkle:shortVersionString>1.2.90</sparkle:shortVersionString>
+      <title>EplayerX 1.2.91</title>
+      <pubDate>Sat, 12 Dec 2026 15:58:42 GMT</pubDate>
+      <sparkle:version>201</sparkle:version>
+      <sparkle:shortVersionString>1.2.91</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 修复倍速播放时，拖动进度条或重新加载视频后，实际播放速度可能与所选倍速不一致的问题。
-- 改善部分 TrueHD 音轨转码时的音画同步，减少跳转后或长时间播放时的声音偏移。
-- 播放日志现在会自动保存在本机。遇到问题后，可直接在播放设置中导出最近的日志，无需提前开启记录。分享前请移除播放地址等敏感信息。
+- 字幕延迟和弹幕偏移现在可以直接输入秒数，支持正负值。也可以用加减按钮每次微调 0.1 秒。
+- 修复播放地址重定向、预加载下一集或切换片源后，播放进度可能无法同步到 Emby 服务器的问题。
+- 修复切换服务器线路后，侧边栏菜单可能未正确勾选当前线路的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Fixed an issue where playback could resume at the wrong speed after seeking or reloading a video.
-- Improved audio sync when transcoding some TrueHD tracks, especially after seeking or during long playback sessions.
-- Recent playback logs are now saved automatically on your Mac. You can export them from playback settings after a problem occurs. Remove sensitive information such as streaming URLs before sharing a log.
+- Enter a positive or negative offset in seconds for subtitles and scrolling comments (danmaku). Use the plus and minus buttons to fine-tune timing in 0.1-second steps.
+- Fixed an issue where playback progress could stop syncing to Emby when a stream was redirected, the next episode was preloaded, or you switched sources.
+- The sidebar menu now marks the correct server route after you switch.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.90-macos/EplayerX-1.2.90-198-macOS-Intel.zip" sparkle:edSignature="0VelXsaYgEGmfp5Fy4bIfHMINGcFI+jdJHaFh7txPf2JU+Bj4GPvSPtrM6CjzOTwBDN7CKKBlN9RY8p0cfO7Ag==" length="75089204" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.91-macos/EplayerX-1.2.91-201-macOS-Intel.zip" sparkle:edSignature="K68WqajfXOPuAO5zWoKQN+jB8K5ck1o8zwDXIPO92vqmhUJrCepOOICBkWRrfiHzt8sURutN5HU+e5Nb1GrjDA==" length="75092817" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zPT0iCmzEKzXQcfaUYu6bV7hMt2iVXg604yZ5lqCntglXZmb9MLER0Ri3kojA+MXl066esrNnuqGz8iI7kaHDQ==
-length: 2067
+edSignature: jHoDwWssroXKS9TiC6qiDFvSkQSEoM5a1pKqbudSbY6qdVMOufwY2kSstUZGTJtKWWnNT+OTEDTHTMszEcwfDA==
+length: 1965
 -->
