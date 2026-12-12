@@ -4,27 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.88</title>
-      <pubDate>Fri, 11 Dec 2026 09:33:54 GMT</pubDate>
-      <sparkle:version>194</sparkle:version>
-      <sparkle:shortVersionString>1.2.88</sparkle:shortVersionString>
+      <title>EplayerX 1.2.89</title>
+      <pubDate>Sat, 12 Dec 2026 02:07:58 GMT</pubDate>
+      <sparkle:version>196</sparkle:version>
+      <sparkle:shortVersionString>1.2.89</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 修复 TrueHD 等音轨在转码播放、跳转或续播时可能出现的音画不同步问题：以首个有效解码帧对齐时间戳，并在遇到解码缺口时自动重新同步，保持音画稳定对齐。
+- 优化在线长片的加载，缩短部分 MP4 文件开始播放前的等待时间。
+- 拖动进度条时，播放器会尽量复用已获取的播放地址，减少重复请求，让画面更快跟上。
+- 修复部分 MP4 文件因音视频数据存放位置相距较远而在播放中反复缓冲的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Fixed audio/video sync drift when transcoding audio tracks (such as TrueHD) during playback, seeking, or resume by anchoring timestamps to the first decoded frame and resynchronizing across decode gaps.
+- Some longer MP4 videos now start faster when streaming.
+- Seeking now reuses the streaming URL when possible, so playback can resume sooner after you drag the progress bar.
+- Fixed repeated buffering in some MP4 files that store audio and video data far apart.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.88-macos/EplayerX-1.2.88-194-macOS-Intel.zip" sparkle:edSignature="T9Uw9EDacdTB7VIJ6ONwVO6EOF8PVMqpPOPDfPpBTJsUSaMEVfCIeZ3m2mviOMO8iRvjy3+T+whIuL0yNFvnBg==" length="75083739" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.89-macos/EplayerX-1.2.89-196-macOS-Intel.zip" sparkle:edSignature="8j+9qMx61yAVV+ji1g9RBn3gF1pIhIxWxPFN769OXVtrBNXMhqLcfvwkpMqU9q7Tiilr/wkC5Gw9pZxxC2SnDw==" length="75086992" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 54aE7Lo2Ji4X7WVDh9drSPda3s60SprHdMAYGIui14ghjhUmyQoe2e4TtVV6+6eWEbpc2Esmd5HjYufFKgxiAg==
-length: 1636
+edSignature: zAd9Y4uAZT+MIC1AHqekb4WVnMv15Ldug93DmzILJO5LeVvZLQbIiKcZOJ37y1BoKt3AunJe/oykW7c9+nfjDg==
+length: 1792
 -->

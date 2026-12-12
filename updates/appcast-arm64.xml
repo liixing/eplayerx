@@ -4,27 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.88</title>
-      <pubDate>Fri, 11 Dec 2026 09:33:54 GMT</pubDate>
-      <sparkle:version>194</sparkle:version>
-      <sparkle:shortVersionString>1.2.88</sparkle:shortVersionString>
+      <title>EplayerX 1.2.89</title>
+      <pubDate>Sat, 12 Dec 2026 02:07:57 GMT</pubDate>
+      <sparkle:version>196</sparkle:version>
+      <sparkle:shortVersionString>1.2.89</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 修复 TrueHD 等音轨在转码播放、跳转或续播时可能出现的音画不同步问题：以首个有效解码帧对齐时间戳，并在遇到解码缺口时自动重新同步，保持音画稳定对齐。
+- 优化在线长片的加载，缩短部分 MP4 文件开始播放前的等待时间。
+- 拖动进度条时，播放器会尽量复用已获取的播放地址，减少重复请求，让画面更快跟上。
+- 修复部分 MP4 文件因音视频数据存放位置相距较远而在播放中反复缓冲的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Fixed audio/video sync drift when transcoding audio tracks (such as TrueHD) during playback, seeking, or resume by anchoring timestamps to the first decoded frame and resynchronizing across decode gaps.
+- Some longer MP4 videos now start faster when streaming.
+- Seeking now reuses the streaming URL when possible, so playback can resume sooner after you drag the progress bar.
+- Fixed repeated buffering in some MP4 files that store audio and video data far apart.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.88-macos/EplayerX-1.2.88-194-macOS-Apple-Silicon.zip" sparkle:edSignature="ncMqSofmaghm1kmzhdmQGdPO6xYMImQQNb8HZ9jhzZ6ZPoZq293IS4IsNiuckD1mV1efzheSfdSDwwlNiVWnDQ==" length="70369395" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.89-macos/EplayerX-1.2.89-196-macOS-Apple-Silicon.zip" sparkle:edSignature="0/st9CLnb6rjjTjDFeCE6ja4zUqLSE0WXAixfDRfapkHXhRRTiROBnBiVfPjP1LvGQ9WsDuNc0PpcjNZQGa9Dw==" length="70378074" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: n9a+/brXCSqZYfo5XxvfVTH9/2bVGMNdPAnoiMrjOqx7a/Q4CY6XX9L2Bhuw1jIIoUcY0bQ8VVZsS3oXsj17BA==
-length: 1652
+edSignature: SIxGmT1/Z5JfOaZi06hKV8y2kyKVoqm4MKPHMf/ZgXgSE2IKfJZHpabvJAJJBTP+bR6/nuI/Y0k7DnbrvjqiCg==
+length: 1808
 -->
