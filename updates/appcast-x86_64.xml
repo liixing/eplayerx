@@ -4,31 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.89</title>
-      <pubDate>Sat, 12 Dec 2026 02:07:58 GMT</pubDate>
-      <sparkle:version>196</sparkle:version>
-      <sparkle:shortVersionString>1.2.89</sparkle:shortVersionString>
+      <title>EplayerX 1.2.90</title>
+      <pubDate>Sat, 12 Dec 2026 08:02:04 GMT</pubDate>
+      <sparkle:version>198</sparkle:version>
+      <sparkle:shortVersionString>1.2.90</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 优化在线长片的加载，缩短部分 MP4 文件开始播放前的等待时间。
-- 拖动进度条时，播放器会尽量复用已获取的播放地址，减少重复请求，让画面更快跟上。
-- 修复部分 MP4 文件因音视频数据存放位置相距较远而在播放中反复缓冲的问题。
+- 修复倍速播放时，拖动进度条或重新加载视频后，实际播放速度可能与所选倍速不一致的问题。
+- 改善部分 TrueHD 音轨转码时的音画同步，减少跳转后或长时间播放时的声音偏移。
+- 播放日志现在会自动保存在本机。遇到问题后，可直接在播放设置中导出最近的日志，无需提前开启记录。分享前请移除播放地址等敏感信息。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Some longer MP4 videos now start faster when streaming.
-- Seeking now reuses the streaming URL when possible, so playback can resume sooner after you drag the progress bar.
-- Fixed repeated buffering in some MP4 files that store audio and video data far apart.
+- Fixed an issue where playback could resume at the wrong speed after seeking or reloading a video.
+- Improved audio sync when transcoding some TrueHD tracks, especially after seeking or during long playback sessions.
+- Recent playback logs are now saved automatically on your Mac. You can export them from playback settings after a problem occurs. Remove sensitive information such as streaming URLs before sharing a log.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.89-macos/EplayerX-1.2.89-196-macOS-Intel.zip" sparkle:edSignature="8j+9qMx61yAVV+ji1g9RBn3gF1pIhIxWxPFN769OXVtrBNXMhqLcfvwkpMqU9q7Tiilr/wkC5Gw9pZxxC2SnDw==" length="75086992" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.90-macos/EplayerX-1.2.90-198-macOS-Intel.zip" sparkle:edSignature="0VelXsaYgEGmfp5Fy4bIfHMINGcFI+jdJHaFh7txPf2JU+Bj4GPvSPtrM6CjzOTwBDN7CKKBlN9RY8p0cfO7Ag==" length="75089204" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zAd9Y4uAZT+MIC1AHqekb4WVnMv15Ldug93DmzILJO5LeVvZLQbIiKcZOJ37y1BoKt3AunJe/oykW7c9+nfjDg==
-length: 1792
+edSignature: zPT0iCmzEKzXQcfaUYu6bV7hMt2iVXg604yZ5lqCntglXZmb9MLER0Ri3kojA+MXl066esrNnuqGz8iI7kaHDQ==
+length: 2067
 -->
