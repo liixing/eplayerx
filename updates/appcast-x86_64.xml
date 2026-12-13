@@ -4,31 +4,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.93</title>
-      <pubDate>Sun, 13 Dec 2026 15:04:38 GMT</pubDate>
-      <sparkle:version>203</sparkle:version>
-      <sparkle:shortVersionString>1.2.93</sparkle:shortVersionString>
+      <title>EplayerX 1.2.94</title>
+      <pubDate>Sun, 13 Dec 2026 16:32:31 GMT</pubDate>
+      <sparkle:version>204</sparkle:version>
+      <sparkle:shortVersionString>1.2.94</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 优化通过网络播放蓝光 ISO 的速度，缩短部分影片打开和拖动进度条后的等待时间。
-- 改善部分 TrueHD 音轨在跳转或长时间播放后出现的音画不同步问题。
-- 改善部分杜比视界 Profile 7 影片在起播和跳转时的画面稳定性。
+- 改善部分 H.264 编码的 MKV 视频在损坏片段附近的播放和跳转。播放器会跳过受损的视频帧，减少画面卡住或播放中断的情况。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Some Blu-ray ISO files now start playing sooner and resume faster after seeking over a network.
-- Improved audio sync for some TrueHD tracks after seeking and during long playback sessions.
-- Improved picture stability when starting or seeking in some Dolby Vision Profile 7 videos.
+- Improved playback and seeking in partially corrupted H.264 MKV files. The player now skips damaged video frames to reduce freezes and interruptions.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.93-macos/EplayerX-1.2.93-203-macOS-Intel.zip" sparkle:edSignature="0/gXQ0Kkp0Yq8Y6WFRxfi9qihIJTAJaiFsyjlYEsbCd+1R9sp2jwGz3UQbiZyaQnLL28VkP8t4p6Tk1c81xBCw==" length="75149158" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.94-macos/EplayerX-1.2.94-204-macOS-Intel.zip" sparkle:edSignature="fwdvlEsZnHUPK2LI7ul0ijeAT+3DiGLQ1cRxrOCqKpy2e99SvD4rmM3FrLi2DItHawSyr7Ujf6CaiWP0EkkPBw==" length="75149733" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /Iv4r5Fqw7+wkUecF4sVCromezmXIgyegI5ByZT3o+yxKJRke3rsYHf9p6m7nc/Nw4B5AF9Rjw4EZ3Bdo2RlAw==
-length: 1789
+edSignature: leldYHBgejnaaEuWFNjWDMJebIVnp8NvHqYC7tlUD1LXCdCZ8H7wXFB1VDZJ0bLPXx/QCM2EX0Ao3loxroYZDg==
+length: 1532
 -->
