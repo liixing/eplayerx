@@ -4,31 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.92</title>
-      <pubDate>Sun, 13 Dec 2026 08:49:40 GMT</pubDate>
-      <sparkle:version>202</sparkle:version>
-      <sparkle:shortVersionString>1.2.92</sparkle:shortVersionString>
+      <title>EplayerX 1.2.93</title>
+      <pubDate>Sun, 13 Dec 2026 15:04:36 GMT</pubDate>
+      <sparkle:version>203</sparkle:version>
+      <sparkle:shortVersionString>1.2.93</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 同一媒体库中，扫描还没结束时也能继续添加其他文件夹的刷新任务。每个任务都可以单独查看进度、暂停、继续或取消，重启应用后仍会保留各自的进度。
-- 优化 SMB 共享视频的连续读取，改善播放 FTP 视频时拖动进度条后的恢复。
-- 降低复杂 ASS 特效字幕的渲染开销，尤其是大量字幕效果同时出现时。
+- 优化通过网络播放蓝光 ISO 的速度，缩短部分影片打开和拖动进度条后的等待时间。
+- 改善部分 TrueHD 音轨在跳转或长时间播放后出现的音画不同步问题。
+- 改善部分杜比视界 Profile 7 影片在起播和跳转时的画面稳定性。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Queue more folders for refresh while a scan is running in the same library. Track, pause, resume, or cancel each task separately. Each task keeps its progress when you restart the app.
-- Improved continuous playback from SMB shares and recovery after seeking in videos streamed over FTP.
-- Reduced the work needed to render complex ASS subtitles, especially when many effects appear at once.
+- Some Blu-ray ISO files now start playing sooner and resume faster after seeking over a network.
+- Improved audio sync for some TrueHD tracks after seeking and during long playback sessions.
+- Improved picture stability when starting or seeking in some Dolby Vision Profile 7 videos.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.92-macos/EplayerX-1.2.92-202-macOS-Apple-Silicon.zip" sparkle:edSignature="YNKcXvipom3gl11DW95N/tRGdUt+W29HUM8fXKmcEge+JjZjyLROKyEGAnX7ZO8buz731t7zfVBylS0kD7FBDg==" length="70418749" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.93-macos/EplayerX-1.2.93-203-macOS-Apple-Silicon.zip" sparkle:edSignature="UZaAAGQxArXwJgZ9hKMSc0GfRap4rMCJvE9M76pyrMT4bYlMJ3nt+z31IXlU4uMZInDr2l50slNJ5Lv7MQBeAg==" length="70429348" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RTuTXIiFvzMxeYR1+QoCpVzmUwer4p83UsZrUckaR/aRQVxDZYjxS2I45MD8Znbwb8uXPgqDj+Qmbun6ovs4Cg==
-length: 2028
+edSignature: ynXOwxuNfH74J5+Z+uP4uXdUa75k8/GnzVSQDCd3IZB6KWidj3/i9yN1hX1nQuxrD8GuCNx95tIqmdgXRpzwDg==
+length: 1805
 -->
