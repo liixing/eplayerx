@@ -4,31 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.91</title>
-      <pubDate>Sat, 12 Dec 2026 15:58:41 GMT</pubDate>
-      <sparkle:version>201</sparkle:version>
-      <sparkle:shortVersionString>1.2.91</sparkle:shortVersionString>
+      <title>EplayerX 1.2.92</title>
+      <pubDate>Sun, 13 Dec 2026 08:49:40 GMT</pubDate>
+      <sparkle:version>202</sparkle:version>
+      <sparkle:shortVersionString>1.2.92</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 字幕延迟和弹幕偏移现在可以直接输入秒数，支持正负值。也可以用加减按钮每次微调 0.1 秒。
-- 修复播放地址重定向、预加载下一集或切换片源后，播放进度可能无法同步到 Emby 服务器的问题。
-- 修复切换服务器线路后，侧边栏菜单可能未正确勾选当前线路的问题。
+- 同一媒体库中，扫描还没结束时也能继续添加其他文件夹的刷新任务。每个任务都可以单独查看进度、暂停、继续或取消，重启应用后仍会保留各自的进度。
+- 优化 SMB 共享视频的连续读取，改善播放 FTP 视频时拖动进度条后的恢复。
+- 降低复杂 ASS 特效字幕的渲染开销，尤其是大量字幕效果同时出现时。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Enter a positive or negative offset in seconds for subtitles and scrolling comments (danmaku). Use the plus and minus buttons to fine-tune timing in 0.1-second steps.
-- Fixed an issue where playback progress could stop syncing to Emby when a stream was redirected, the next episode was preloaded, or you switched sources.
-- The sidebar menu now marks the correct server route after you switch.
+- Queue more folders for refresh while a scan is running in the same library. Track, pause, resume, or cancel each task separately. Each task keeps its progress when you restart the app.
+- Improved continuous playback from SMB shares and recovery after seeking in videos streamed over FTP.
+- Reduced the work needed to render complex ASS subtitles, especially when many effects appear at once.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.91-macos/EplayerX-1.2.91-201-macOS-Apple-Silicon.zip" sparkle:edSignature="2vd5WX0snD3a0VgIR/DAR2znOzuizMHJ4lLUWKIzTrykOtEtuL/diaaGdmNQe/o/ZxulGmAIfDTe1mdYyGf6Dg==" length="70384243" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.92-macos/EplayerX-1.2.92-202-macOS-Apple-Silicon.zip" sparkle:edSignature="YNKcXvipom3gl11DW95N/tRGdUt+W29HUM8fXKmcEge+JjZjyLROKyEGAnX7ZO8buz731t7zfVBylS0kD7FBDg==" length="70418749" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RRi5jhB2KG6vMUN6/NrMAX4qjyIo0yGB5L45530buwrkCec9sNS34xi+axv85ImSMw15/pFOLt+Qb3KGCWKdBw==
-length: 1981
+edSignature: RTuTXIiFvzMxeYR1+QoCpVzmUwer4p83UsZrUckaR/aRQVxDZYjxS2I45MD8Znbwb8uXPgqDj+Qmbun6ovs4Cg==
+length: 2028
 -->
