@@ -4,37 +4,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.95</title>
-      <pubDate>Wed, 16 Dec 2026 00:21:42 GMT</pubDate>
-      <sparkle:version>205</sparkle:version>
-      <sparkle:shortVersionString>1.2.95</sparkle:shortVersionString>
+      <title>EplayerX 1.2.96</title>
+      <pubDate>Wed, 16 Dec 2026 16:44:49 GMT</pubDate>
+      <sparkle:version>208</sparkle:version>
+      <sparkle:shortVersionString>1.2.96</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 在「设置」中可选择仅保留最后一个视频的缓存、退出播放时清理，或设置总容量来保留多个视频。达到上限后，优先清理最久未播放的片段。
-- 首页和详情页支持播放 Emby、Jellyfin 提供的预告片。即使没有匹配到 TMDB 条目，也能播放服务器上的预告片。
-- 浏览 SMB 或 FTP 共享中的蓝光原盘目录时，可以直接播放正片，也可以继续浏览原始文件。
-- 改进外挂字幕与影片版本的匹配。同一语言有多个候选字幕时，优先选择完整字幕，减少只显示部分对白的情况。
-- 从剧集详情打开下载列表时，自动切换到当前季并定位到所选集。
-- 支持通过播放链接打开已获访问权限的本地视频。
+- 在播放器的「画质增强」中开启「氛围模式」，让画面边缘的色彩延伸到黑边。可选择柔和、平衡、鲜艳或极致四档强度。
+- 播放器会记住你为每个视频手动选择的音轨。即使播放链接变了，或影片没有匹配到 TMDB，继续播放时也能恢复上次的选择。
+- 详情页找不到片源时，可直接为 Emby 或 Jellyfin 服务器切换外部 ID 匹配或名称搜索。更改后只重新搜索这台服务器。
+- 改进向后跳转时的缓冲策略，优先加载当前位置紧接着要播放的片段，减少回看时的等待。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Choose how to keep your video cache in Settings. Keep only the last video, clear the cache when you exit playback, or set a total size limit for multiple videos. When the cache fills up, the least recently played segments are removed first.
-- Watch trailers from Emby and Jellyfin on the home screen and detail pages, even when a title has no TMDB match.
-- Play the main feature directly from a Blu-ray folder on an SMB or FTP share. You can still browse the individual files.
-- External subtitles now match the video edition more closely. When several tracks match your language, the player favors full subtitles over forced subtitles.
-- Opening the download list from an episode now takes you to the current season and scrolls to the selected episode.
-- Playback links can now open local videos that EplayerX has permission to access.
+- Turn on Ambient Mode in Picture Enhancement to extend colors from the edges of the video into the black bars. Choose from four intensities — Soft, Balanced, Vivid, or Extreme.
+- EplayerX remembers the audio track you select for each video, even if the playback URL changes or the title has no TMDB match.
+- If the detail page finds no sources, you can switch an Emby or Jellyfin server between external ID and title matching right there. Only that server is searched again.
+- After you seek backward, the player prioritizes buffering the next few moments of video to reduce the wait before playback resumes.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.95-macos/EplayerX-1.2.95-205-macOS-Intel.zip" sparkle:edSignature="i7bijQMRVHGIUgLuzCNzJ2MM+ySXwcr/ZhtmQP5hG9XzqDaGWp5MMYhjfyct/qZYULuGH1Tz139vrshbt85zBg==" length="75846290" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.96-macos/EplayerX-1.2.96-208-macOS-Intel.zip" sparkle:edSignature="aYRc723rZ6NGmWVUKmUmcN/kSI52aGHwqwFPOY6bOiltkDvGrR0j837Jddr2WXoK/ssxUx30VgJVHBKFxJVHCQ==" length="76026860" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ibo8kCIeVEgwy/9Qj5EVXDGeHoLnoFsd6gXlXJsRbfBdQpVRoW+i4z3ITQ2xXJe+hMFGq1eDSUtpb1xnsZa8Aw==
-length: 2823
+edSignature: KBtZXGrgMOKdCXaAPW8+1lss0s7AVliMSSzy2IILBUiZzQ0kpIUNkGLmwoTftiOzlQjKwi/MkEz6aEBbDY+UAw==
+length: 2435
 -->
