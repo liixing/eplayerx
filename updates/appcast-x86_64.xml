@@ -4,27 +4,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.94</title>
-      <pubDate>Sun, 13 Dec 2026 16:32:31 GMT</pubDate>
-      <sparkle:version>204</sparkle:version>
-      <sparkle:shortVersionString>1.2.94</sparkle:shortVersionString>
+      <title>EplayerX 1.2.95</title>
+      <pubDate>Wed, 16 Dec 2026 00:21:42 GMT</pubDate>
+      <sparkle:version>205</sparkle:version>
+      <sparkle:shortVersionString>1.2.95</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 改善部分 H.264 编码的 MKV 视频在损坏片段附近的播放和跳转。播放器会跳过受损的视频帧，减少画面卡住或播放中断的情况。
+- 在「设置」中可选择仅保留最后一个视频的缓存、退出播放时清理，或设置总容量来保留多个视频。达到上限后，优先清理最久未播放的片段。
+- 首页和详情页支持播放 Emby、Jellyfin 提供的预告片。即使没有匹配到 TMDB 条目，也能播放服务器上的预告片。
+- 浏览 SMB 或 FTP 共享中的蓝光原盘目录时，可以直接播放正片，也可以继续浏览原始文件。
+- 改进外挂字幕与影片版本的匹配。同一语言有多个候选字幕时，优先选择完整字幕，减少只显示部分对白的情况。
+- 从剧集详情打开下载列表时，自动切换到当前季并定位到所选集。
+- 支持通过播放链接打开已获访问权限的本地视频。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Improved playback and seeking in partially corrupted H.264 MKV files. The player now skips damaged video frames to reduce freezes and interruptions.
+- Choose how to keep your video cache in Settings. Keep only the last video, clear the cache when you exit playback, or set a total size limit for multiple videos. When the cache fills up, the least recently played segments are removed first.
+- Watch trailers from Emby and Jellyfin on the home screen and detail pages, even when a title has no TMDB match.
+- Play the main feature directly from a Blu-ray folder on an SMB or FTP share. You can still browse the individual files.
+- External subtitles now match the video edition more closely. When several tracks match your language, the player favors full subtitles over forced subtitles.
+- Opening the download list from an episode now takes you to the current season and scrolls to the selected episode.
+- Playback links can now open local videos that EplayerX has permission to access.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.94-macos/EplayerX-1.2.94-204-macOS-Intel.zip" sparkle:edSignature="fwdvlEsZnHUPK2LI7ul0ijeAT+3DiGLQ1cRxrOCqKpy2e99SvD4rmM3FrLi2DItHawSyr7Ujf6CaiWP0EkkPBw==" length="75149733" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.95-macos/EplayerX-1.2.95-205-macOS-Intel.zip" sparkle:edSignature="i7bijQMRVHGIUgLuzCNzJ2MM+ySXwcr/ZhtmQP5hG9XzqDaGWp5MMYhjfyct/qZYULuGH1Tz139vrshbt85zBg==" length="75846290" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: leldYHBgejnaaEuWFNjWDMJebIVnp8NvHqYC7tlUD1LXCdCZ8H7wXFB1VDZJ0bLPXx/QCM2EX0Ao3loxroYZDg==
-length: 1532
+edSignature: ibo8kCIeVEgwy/9Qj5EVXDGeHoLnoFsd6gXlXJsRbfBdQpVRoW+i4z3ITQ2xXJe+hMFGq1eDSUtpb1xnsZa8Aw==
+length: 2823
 -->
