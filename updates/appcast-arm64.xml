@@ -4,33 +4,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.96</title>
-      <pubDate>Wed, 16 Dec 2026 16:44:48 GMT</pubDate>
-      <sparkle:version>208</sparkle:version>
-      <sparkle:shortVersionString>1.2.96</sparkle:shortVersionString>
+      <title>EplayerX 1.2.97</title>
+      <pubDate>Thu, 17 Dec 2026 09:47:10 GMT</pubDate>
+      <sparkle:version>209</sparkle:version>
+      <sparkle:shortVersionString>1.2.97</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 在播放器的「画质增强」中开启「氛围模式」，让画面边缘的色彩延伸到黑边。可选择柔和、平衡、鲜艳或极致四档强度。
-- 播放器会记住你为每个视频手动选择的音轨。即使播放链接变了，或影片没有匹配到 TMDB，继续播放时也能恢复上次的选择。
-- 详情页找不到片源时，可直接为 Emby 或 Jellyfin 服务器切换外部 ID 匹配或名称搜索。更改后只重新搜索这台服务器。
-- 改进向后跳转时的缓冲策略，优先加载当前位置紧接着要播放的片段，减少回看时的等待。
+- 在「设置 → 关于 → 问题反馈」打开反馈页面时，EplayerX 会在后台上传这台 Mac 的播放日志，方便排查问题。
+- 可以将图标库地址和自定义弹幕地址上传到 EplayerX 账号，在设备间同步。设备列表也支持移除与本机同名的旧记录。
+- 批量下载剧集时，列表会高亮详情页当前选中的一集。修复切换片源后可能定位到错误季或集的问题。
+- 改进高码率视频的缓冲策略。在线播放首次连接超时时，播放器会自动重试一次。
+- 修复部分 10 位视频在氛围模式下边缘颜色不准确的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Turn on Ambient Mode in Picture Enhancement to extend colors from the edges of the video into the black bars. Choose from four intensities — Soft, Balanced, Vivid, or Extreme.
-- EplayerX remembers the audio track you select for each video, even if the playback URL changes or the title has no TMDB match.
-- If the detail page finds no sources, you can switch an Emby or Jellyfin server between external ID and title matching right there. Only that server is searched again.
-- After you seek backward, the player prioritizes buffering the next few moments of video to reduce the wait before playback resumes.
+- Open Settings → About → Feedback to report an issue. When the feedback page opens, EplayerX uploads playback logs from this Mac in the background to help diagnose the problem.
+- Upload icon library and custom danmaku URLs to your EplayerX account to sync them across devices. You can also remove old device entries that share this Mac’s name.
+- The batch download list now highlights the episode selected on the detail page. Fixed an issue that could take you to the wrong season or episode after switching sources.
+- Improved buffering for high-bitrate video. The player now retries once if the initial connection to an online video times out.
+- Fixed inaccurate edge colors in Ambient Mode for some 10-bit videos.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.96-macos/EplayerX-1.2.96-208-macOS-Apple-Silicon.zip" sparkle:edSignature="V4Czqc9g/ngzoRaagLsoOlcp31BpcZLJrDQ0XXolPybPM1PDydIZ8NMRU9R1HkbUwTlMuKhhw/J381X9F/RYCw==" length="71252050" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.97-macos/EplayerX-1.2.97-209-macOS-Apple-Silicon.zip" sparkle:edSignature="ImP9VwqSauDvS57ccXtl3Y5Ni/EkQRZmNYC+ozkOax9Dk0D42qbSRGJu/PTEm40UPZAwQtYeVD+pnaAN2chtAg==" length="71300556" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uxrY4p4QSb4L5WHIN+hx4FJp44OywlkBCxOGptHyvTkY3NFMzdlADXu9tQJQcOw8pqFB4MZyrw4NR/GH1/jWBQ==
-length: 2451
+edSignature: lrP6fnTG1XSoym+aTNO/ZrAuCmXM9LKRIeI8vKqbbxVhIFFCy0byOMgAZKn1Ja0+8UXYucI/4MTqMmY6r/94DQ==
+length: 2585
 -->
