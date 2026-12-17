@@ -4,35 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.97</title>
-      <pubDate>Thu, 17 Dec 2026 09:47:11 GMT</pubDate>
-      <sparkle:version>209</sparkle:version>
-      <sparkle:shortVersionString>1.2.97</sparkle:shortVersionString>
+      <title>EplayerX 1.2.98</title>
+      <pubDate>Thu, 17 Dec 2026 13:34:13 GMT</pubDate>
+      <sparkle:version>210</sparkle:version>
+      <sparkle:shortVersionString>1.2.98</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 在「设置 → 关于 → 问题反馈」打开反馈页面时，EplayerX 会在后台上传这台 Mac 的播放日志，方便排查问题。
-- 可以将图标库地址和自定义弹幕地址上传到 EplayerX 账号，在设备间同步。设备列表也支持移除与本机同名的旧记录。
-- 批量下载剧集时，列表会高亮详情页当前选中的一集。修复切换片源后可能定位到错误季或集的问题。
-- 改进高码率视频的缓冲策略。在线播放首次连接超时时，播放器会自动重试一次。
-- 修复部分 10 位视频在氛围模式下边缘颜色不准确的问题。
+- 改进 Emby 和 Jellyfin 的片源加载。服务器响应较慢或一季的集数较多时，详情页更容易列全片源。
+- 获取播放信息超时时，详情页会保留已列出的剧集版本。点击播放时，播放器会重新请求你选中的版本。
+- 修复批量下载时，部分服务器返回的季号缺失或重复，导致不同季的剧集混在一起的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Open Settings → About → Feedback to report an issue. When the feedback page opens, EplayerX uploads playback logs from this Mac in the background to help diagnose the problem.
-- Upload icon library and custom danmaku URLs to your EplayerX account to sync them across devices. You can also remove old device entries that share this Mac’s name.
-- The batch download list now highlights the episode selected on the detail page. Fixed an issue that could take you to the wrong season or episode after switching sources.
-- Improved buffering for high-bitrate video. The player now retries once if the initial connection to an online video times out.
-- Fixed inaccurate edge colors in Ambient Mode for some 10-bit videos.
+- The detail page now loads sources more reliably from Emby and Jellyfin, especially when a server responds slowly or a season has many episodes.
+- If a request for playback details times out, the episode versions already listed stay visible. Press Play to retry the version you selected.
+- Fixed an issue that could group episodes from different seasons together in batch downloads when a server returned missing or duplicate season numbers.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.97-macos/EplayerX-1.2.97-209-macOS-Intel.zip" sparkle:edSignature="5trAU6Td7R2K3QA+r2MGE8DjKRD1McTgL2ihI1NKEZOuTqUw0VbWau9AkzDDiH/Bu+g8p+sDyhpdhtG0ouv1Bw==" length="76079422" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.98-macos/EplayerX-1.2.98-210-macOS-Intel.zip" sparkle:edSignature="x7ef9papbkUN5OS5t8ee1t6F+OqhvaeZqHbvTi6YBkqlucojEmCedjczxAJTp5MHWOzmipvalCx3UrbPViu1BA==" length="76081941" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4Px13j343TaSRjro7HWu/7DZl9MYsDFB1qnPGMVQ6x461hdWBYjCLqLEzkHsBvu0a0qIJEMrlsul3gmio9y3AQ==
-length: 2569
+edSignature: 73Tl2ytTX31uyhxX3ofn4NAZOsK21rw70n6sC84Aq7QAjUOvrCjqNits/+senYl2KlIW1EnXvRIQyRCmd6+hDg==
+length: 2050
 -->
