@@ -4,37 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.99</title>
-      <pubDate>Fri, 18 Dec 2026 10:08:15 GMT</pubDate>
-      <sparkle:version>211</sparkle:version>
-      <sparkle:shortVersionString>1.2.99</sparkle:shortVersionString>
+      <title>EplayerX 1.2.100</title>
+      <pubDate>Fri, 18 Dec 2026 16:40:35 GMT</pubDate>
+      <sparkle:version>212</sparkle:version>
+      <sparkle:shortVersionString>1.2.100</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 视频缓存新增 15、20、30、40 和 50 GB 五档容量，播放高码率影片时可以提前缓存更多内容。
-- 修复部分带有Dolby Digital Plus（E-AC-3）音轨的影片无法开始播放的问题。
-- 修复部分服务器用 .mkv 地址返回 HLS 播放列表时，视频无法打开的问题。
-- 改进杜比视界 Profile 5 影片的氛围光颜色，让画面边缘的光效更贴近影片原色。
-- 进入媒体库时不再重复检测所有服务器。取消刷新时，服务器会保留上次的连接状态。
-- 首页的流媒体平台卡片采用磨砂背景，让平台标志更清晰。
+- 优化在线视频预加载，减少播放过程中不必要的网络重连。
+- 修复启动时同时加载多项媒体库数据可能导致应用闪退的问题。
+- 修复首页 Emby 合集榜单在未指定样式时显示为普通海报的问题。现在默认显示合集卡片。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Added 15, 20, 30, 40, and 50 GB video cache options so you can buffer more of a high-bitrate movie ahead of playback.
-- Fixed a playback startup issue affecting some videos with Dolby Digital Plus (E-AC-3) audio.
-- Fixed a playback issue when a server returns an HLS playlist at a .mkv URL.
-- Ambient lighting now matches the colors at the edges of Dolby Vision Profile 5 videos more closely.
-- Opening the library no longer checks every server again. Canceling a refresh preserves the last known connection status.
-- Streaming service cards on the home screen now use a frosted background to make logos easier to read.
+- Reduced unnecessary network reconnections while buffering online videos.
+- Fixed a crash that could occur while loading the media library at startup.
+- Fixed an issue where Emby collection charts on the home screen showed standard posters when no layout was selected. They now show collection cards by default.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.99-macos/EplayerX-1.2.99-211-macOS-Intel.zip" sparkle:edSignature="HnRePtlpPkEUUJ+o/Ec1tNqVs1ZStTdkWBPRbSxqyyhKAeT+3xCkqkSlpiLwJ97UNkRmzKwLUW3qMGHsQxv/Cw==" length="76092734" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.100-macos/EplayerX-1.2.100-212-macOS-Intel.zip" sparkle:edSignature="GceEE2ZoFQgoOyIJprJjnB4wt72YaZ24mxeGhSKFBsHbS0IGp4vb1UbUAvF8DG96RyKTjhyYOqgG0hHsI2SvAg==" length="76093827" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ae0FiYm2chrNaUwq9cBgcMqmmqp0gFhmu4x8iQzO7UCJqS30zgQeuh9lJ56cljy7hKlg+YJRjAe2d8OJO7HYBg==
-length: 2456
+edSignature: rfKh1oo5HFfHCfO8T4X0m/gnMaOpAz4fziS4sUJP55pdxOfxR6cxcF7XaLpJJQNxpt4Vhbdz9YJBsWP+OHUwAg==
+length: 1818
 -->
