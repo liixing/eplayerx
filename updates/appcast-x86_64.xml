@@ -4,31 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.100</title>
-      <pubDate>Fri, 18 Dec 2026 16:40:35 GMT</pubDate>
-      <sparkle:version>212</sparkle:version>
-      <sparkle:shortVersionString>1.2.100</sparkle:shortVersionString>
+      <title>EplayerX 1.2.101</title>
+      <pubDate>Sat, 19 Dec 2026 08:21:14 GMT</pubDate>
+      <sparkle:version>213</sparkle:version>
+      <sparkle:shortVersionString>1.2.101</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 优化在线视频预加载，减少播放过程中不必要的网络重连。
-- 修复启动时同时加载多项媒体库数据可能导致应用闪退的问题。
-- 修复首页 Emby 合集榜单在未指定样式时显示为普通海报的问题。现在默认显示合集卡片。
+- 减少杜比视界 FEL 影片倍速播放时的画面闪烁。播放速度超过 1.05 倍时暂时停用增强层，恢复正常速度后自动启用。
+- 修复部分视频在等待下一个 HLS 分片时可能一直卡住的问题。
+- 在线播放现在会根据每个视频地址应用 macOS 的 HTTP 代理和例外规则，跳转或更新播放地址后也会重新判断。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Reduced unnecessary network reconnections while buffering online videos.
-- Fixed a crash that could occur while loading the media library at startup.
-- Fixed an issue where Emby collection charts on the home screen showed standard posters when no layout was selected. They now show collection cards by default.
+- Reduced brightness flicker when speeding up Dolby Vision FEL videos. The player temporarily skips the enhancement layer above 1.05× and restores it at normal speed.
+- Fixed an issue that could leave playback stuck while waiting for the next HLS segment.
+- Online playback now follows macOS HTTP proxy settings and exceptions for each video URL, including after a redirect or a link refresh.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.100-macos/EplayerX-1.2.100-212-macOS-Intel.zip" sparkle:edSignature="GceEE2ZoFQgoOyIJprJjnB4wt72YaZ24mxeGhSKFBsHbS0IGp4vb1UbUAvF8DG96RyKTjhyYOqgG0hHsI2SvAg==" length="76093827" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.101-macos/EplayerX-1.2.101-213-macOS-Intel.zip" sparkle:edSignature="76IaLhcrEyorw4siXvvCWR8DSf7pvqlrSmSkX/gSClUybf+KQdAIWsFZ1O75ku88a28Srxklval9eLykTGH8Dw==" length="76102397" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rfKh1oo5HFfHCfO8T4X0m/gnMaOpAz4fziS4sUJP55pdxOfxR6cxcF7XaLpJJQNxpt4Vhbdz9YJBsWP+OHUwAg==
-length: 1818
+edSignature: E6hbujVbI81nib1ethxz26LYT/s+64ML0VoWR9sjWHt0ggyU/Iiq6zcD7UoPcWn+rtCpd7MoxZVk9FLF9+z1Dg==
+length: 1994
 -->
