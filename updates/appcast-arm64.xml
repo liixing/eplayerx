@@ -4,33 +4,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.103</title>
-      <pubDate>Sun, 20 Dec 2026 14:24:44 GMT</pubDate>
-      <sparkle:version>215</sparkle:version>
-      <sparkle:shortVersionString>1.2.103</sparkle:shortVersionString>
+      <title>EplayerX 1.2.104</title>
+      <pubDate>Sun, 20 Dec 2026 17:45:02 GMT</pubDate>
+      <sparkle:version>216</sparkle:version>
+      <sparkle:shortVersionString>1.2.104</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 在「探索」的「收藏」中，可以按已观看或未观看筛选，也可以按服务器分组，或只看某台服务器的收藏。
-- Emby 媒体库支持按文件夹逐级浏览。在排序菜单中切换浏览方式后，每个媒体库都会记住自己的设置。
-- 优化在线播放时的索引读取，减少部分 MKV 和 MP4 视频续播或跳转时的等待。
-- 修复详情页展开「媒体信息」后，较长的文件路径换行时显示不全的问题。
+- 播放时可在「工具」菜单中切换当前服务器上的其他版本，并从原进度继续播放。可选版本按文件大小从大到小排列。
+- 播放器现在能区分 HDR10+ 和 HDR10，并根据视频流更新画质标识。
+- 改善 PGS、DVD 和 DVB 图形字幕的布局，减少画面顶部和底部的字幕在缩放时错位的问题。
+- 改善长时间播放后链接过期时的自动恢复，减少开启氛围灯后从暂停恢复播放时的卡顿。
+- 修复 Emby 收藏列表中可能出现未收藏人物的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- In Explore → Favorites, filter by watched or unwatched, group favorites by server, or view a single server’s favorites.
-- Browse Emby libraries by folder. Choose a view in the sort menu and the app remembers it for each library.
-- Improved how the player reads video indexes to reduce delays when resuming or seeking in some MKV and MP4 streams.
-- Fixed an issue where long file paths were cut off when they wrapped onto multiple lines in Media Info.
+- Switch between versions on the current server from the Tools menu without losing your place. Versions are listed from largest to smallest.
+- The player now distinguishes HDR10+ from HDR10 and updates the badge based on the video stream.
+- Improved the placement of PGS, DVD, and DVB subtitles so text at the top and bottom of the screen stays aligned when resized.
+- Improved recovery when a streaming link expires during a long session and reduced stuttering when resuming with ambient lighting enabled.
+- Fixed an issue where people you hadn’t favorited could appear in Emby Favorites.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.103-macos/EplayerX-1.2.103-215-macOS-Apple-Silicon.zip" sparkle:edSignature="0MZny29Jx5a4+G2dqNB8Wa80z1fDBX91aYPVIpIbsHM5ir4mPefQaB0KmQxZH78a3f7v9FEfXVxa66P2VdfHAg==" length="71439988" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.104-macos/EplayerX-1.2.104-216-macOS-Apple-Silicon.zip" sparkle:edSignature="8RxxQAZbKXHSoUJkGvDE6mbFD8Di2UXwU+eZvev10eqmAq15snWuRu2kz35gf0EngRRc2iYOFNvUVpCgIuwCBg==" length="71462059" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AqToYkLBZbeTRlipmuvDoG6jcuZSImhJUz8zitY54qqvaB6yHmHLXtQ3oMDdlZeIdXIHh74+Q0M6Nj5KvmPaCw==
-length: 2176
+edSignature: dHq0IY5FAk6T9PmM8Nrb8lm2nLzRoSW9I/ZjlD6OIsHTgmV2Dl02ACIu3eF2qWRItK2+eDO/Lzt68TnMm+2GDw==
+length: 2377
 -->
