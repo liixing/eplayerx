@@ -4,33 +4,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.102</title>
-      <pubDate>Sat, 19 Dec 2026 16:47:20 GMT</pubDate>
-      <sparkle:version>214</sparkle:version>
-      <sparkle:shortVersionString>1.2.102</sparkle:shortVersionString>
+      <title>EplayerX 1.2.103</title>
+      <pubDate>Sun, 20 Dec 2026 14:24:44 GMT</pubDate>
+      <sparkle:version>215</sparkle:version>
+      <sparkle:shortVersionString>1.2.103</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 在线播放通过 HTTPS 复用已有连接，减少打开视频和拖动进度条时的等待。
-- 播放 MKV 视频时，提前读取文件中的定位索引，让跳转更快。
-- 修复部分带内嵌文字字幕的 MP4 视频因频繁请求触发服务器限流、导致播放卡顿的问题。
-- 减少部分隔行扫描的 H.264 TS 视频在开始播放或跳转时出现的绿屏闪烁。
+- 在「探索」的「收藏」中，可以按已观看或未观看筛选，也可以按服务器分组，或只看某台服务器的收藏。
+- Emby 媒体库支持按文件夹逐级浏览。在排序菜单中切换浏览方式后，每个媒体库都会记住自己的设置。
+- 优化在线播放时的索引读取，减少部分 MKV 和 MP4 视频续播或跳转时的等待。
+- 修复详情页展开「媒体信息」后，较长的文件路径换行时显示不全的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Online playback reuses existing HTTPS connections to reduce delays when opening videos or seeking.
-- The player now reads the seek index in MKV files ahead of time for faster seeking.
-- Fixed stalls in some MP4 videos with embedded text subtitles caused by repeated requests triggering server rate limits.
-- Reduced green flashes when starting or seeking in some interlaced H.264 TS videos.
+- In Explore → Favorites, filter by watched or unwatched, group favorites by server, or view a single server’s favorites.
+- Browse Emby libraries by folder. Choose a view in the sort menu and the app remembers it for each library.
+- Improved how the player reads video indexes to reduce delays when resuming or seeking in some MKV and MP4 streams.
+- Fixed an issue where long file paths were cut off when they wrapped onto multiple lines in Media Info.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.102-macos/EplayerX-1.2.102-214-macOS-Apple-Silicon.zip" sparkle:edSignature="2Msnx1XVbEC9Ny8LuN9NVvJ7emdbPfysvSo3SJ1xqaX3Xnh2PpG1xw99Yrb0bv93235ZZRPcNoOVMkrme0SeBQ==" length="71348745" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.103-macos/EplayerX-1.2.103-215-macOS-Apple-Silicon.zip" sparkle:edSignature="0MZny29Jx5a4+G2dqNB8Wa80z1fDBX91aYPVIpIbsHM5ir4mPefQaB0KmQxZH78a3f7v9FEfXVxa66P2VdfHAg==" length="71439988" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: iZuB3H7+QABb2nJTb06LJAc6MA2VYddf7gmJ/wMAutK6zVWGq9S1qmIf7FFL76IBqCUpsHJ/wIkBG2G3HBEzAw==
-length: 2025
+edSignature: AqToYkLBZbeTRlipmuvDoG6jcuZSImhJUz8zitY54qqvaB6yHmHLXtQ3oMDdlZeIdXIHh74+Q0M6Nj5KvmPaCw==
+length: 2176
 -->
