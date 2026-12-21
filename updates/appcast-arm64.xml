@@ -4,35 +4,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.104</title>
-      <pubDate>Sun, 20 Dec 2026 17:45:02 GMT</pubDate>
-      <sparkle:version>216</sparkle:version>
-      <sparkle:shortVersionString>1.2.104</sparkle:shortVersionString>
+      <title>EplayerX 1.2.105</title>
+      <pubDate>Mon, 21 Dec 2026 12:46:41 GMT</pubDate>
+      <sparkle:version>217</sparkle:version>
+      <sparkle:shortVersionString>1.2.105</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 播放时可在「工具」菜单中切换当前服务器上的其他版本，并从原进度继续播放。可选版本按文件大小从大到小排列。
-- 播放器现在能区分 HDR10+ 和 HDR10，并根据视频流更新画质标识。
-- 改善 PGS、DVD 和 DVB 图形字幕的布局，减少画面顶部和底部的字幕在缩放时错位的问题。
-- 改善长时间播放后链接过期时的自动恢复，减少开启氛围灯后从暂停恢复播放时的卡顿。
-- 修复 Emby 收藏列表中可能出现未收藏人物的问题。
+- 按 ⌘K 打开「快速搜索」，查找影视、服务器、页面和命令。输入拼音首字母也能找到服务器和页面，按 Tab 可切换搜索范围。
+- 收起侧边栏后，可从工具栏打开快速搜索。可在面板内预览 TMDB 结果，也可带着当前关键词进入服务器搜索。
+- 改善网络波动时的播放恢复，减少部分 HLS 视频超时后反复缓冲的问题。
+- 续播时可利用已有缓存加载内嵌字幕，减少重复下载。
+- 修复调整底部字幕位置时，画面上方或中部的标牌字幕也跟着移动的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Switch between versions on the current server from the Tools menu without losing your place. Versions are listed from largest to smallest.
-- The player now distinguishes HDR10+ from HDR10 and updates the badge based on the video stream.
-- Improved the placement of PGS, DVD, and DVB subtitles so text at the top and bottom of the screen stays aligned when resized.
-- Improved recovery when a streaming link expires during a long session and reduced stuttering when resuming with ambient lighting enabled.
-- Fixed an issue where people you hadn’t favorited could appear in Emby Favorites.
+- Press ⌘K to open Quick Search and find movies, shows, servers, pages, and commands. Use pinyin initials to find servers and pages, or press Tab to switch search scopes.
+- Open Quick Search from the toolbar when the sidebar is collapsed. Preview TMDB matches in the panel or carry your query over to server search.
+- Improved recovery on unstable connections to reduce repeated buffering after some HLS streams time out.
+- When you resume playback, the player can load embedded subtitles from the existing cache to avoid downloading the same data again.
+- Fixed an issue where moving dialogue subtitles at the bottom of the screen also moved signs near the top or middle.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.104-macos/EplayerX-1.2.104-216-macOS-Apple-Silicon.zip" sparkle:edSignature="8RxxQAZbKXHSoUJkGvDE6mbFD8Di2UXwU+eZvev10eqmAq15snWuRu2kz35gf0EngRRc2iYOFNvUVpCgIuwCBg==" length="71462059" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.105-macos/EplayerX-1.2.105-217-macOS-Apple-Silicon.zip" sparkle:edSignature="AjnkpxGlyZy9GHHmbJ6z+2tNO9d7AK/Qs5SgFxX+mpmFmCV7fJbKrL43Kc0MyMFIvk1RN1uG/UKPaZNMxM8kBg==" length="71577863" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dHq0IY5FAk6T9PmM8Nrb8lm2nLzRoSW9I/ZjlD6OIsHTgmV2Dl02ACIu3eF2qWRItK2+eDO/Lzt68TnMm+2GDw==
-length: 2377
+edSignature: S0y9QaqErwtoetOtPz2WDFdwv//oTHP4eEwPjKKRYbGnCu7o6gHzjLxgXBOTCI6qQmePq0hRhVRD8Ow6L+5sAA==
+length: 2500
 -->
