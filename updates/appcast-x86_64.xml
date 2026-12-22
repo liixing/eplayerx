@@ -4,35 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.106</title>
-      <pubDate>Tue, 22 Dec 2026 01:49:55 GMT</pubDate>
-      <sparkle:version>218</sparkle:version>
-      <sparkle:shortVersionString>1.2.106</sparkle:shortVersionString>
+      <title>EplayerX 1.2.107</title>
+      <pubDate>Tue, 22 Dec 2026 08:03:12 GMT</pubDate>
+      <sparkle:version>219</sparkle:version>
+      <sparkle:shortVersionString>1.2.107</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 改善 Emby 播放启动和断线重连，避免提前用掉一次性播放链接。服务器拒绝访问时，减少对同一地址的重复请求。
-- 修复部分区分路径大小写的服务器无法加载视频或外挂字幕的问题。
-- 优化续播时的缓存读取和内嵌字幕加载，减少重复下载。
-- 改善长时间播放网络视频时的内存管理，减少持续缓冲造成的内存增长。
-- 播放 HLS 视频时，如果播放列表跳转到其他站点，播放器会移除原服务器的认证信息。
+- 改善部分 MKV 视频的字幕同步。音轨比画面更早开始时，内嵌字幕会跟随视频时间轴，快进、快退或续播后也能更准确地显示。
+- 改善音频采样率与输出设备不一致时的音画同步，减少长时间倍速播放时逐渐累积的偏差。
+- 调整电影详情页布局。没有合集的电影会给顶部主图留出更多空间，首屏仍能看到完整的播放资源卡片。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Improved playback startup and reconnection on Emby. The player avoids using single-use links prematurely and makes fewer repeat requests when a server denies access.
-- Fixed an issue that could prevent videos or external subtitles from loading on servers with case-sensitive paths.
-- Improved cache use when resuming playback to avoid downloading the same data again for embedded subtitles.
-- Reduced memory growth from buffering during long streaming sessions.
-- When an HLS playlist redirects to another site, the player now removes the original server’s authentication headers and cookies.
+- Improved subtitle sync in MKV files where an audio track starts before the video. Embedded subtitles now follow the video timeline more closely, including after seeking or resuming playback.
+- Reduced audio and video drift during extended playback at higher speeds when the audio track and output device use different sample rates.
+- Movies outside a collection now have more room for artwork at the top of the details page. The first row of playback sources remains fully visible without scrolling.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.106-macos/EplayerX-1.2.106-218-macOS-Intel.zip" sparkle:edSignature="Fn86bSIbVQpI+4qxYc9Yezm1f3eKvq4wn7yJjMh9I6X28apfwGt1ejzXEwuIcq1OUaK8WZbwsuEJzH7Qy3slDA==" length="76392554" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.107-macos/EplayerX-1.2.107-219-macOS-Intel.zip" sparkle:edSignature="NVzjyZoGzP1wq8yrqMyYrUNOEyrQlhqPNaTwkhfYsYz1WfN3sq1/UqVBgWgixp23Gqz2UBW407jBORZ89jftAg==" length="76393131" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: G6GbXF/SMxnk33v9tB3Om36arqVEIF4LbKeamVl7p7/hVx3Fg6IBxKSS5zR2Ts+yusRVjTk4hIYyueT6TK9vAg==
-length: 2353
+edSignature: DAB1liioWxV0k1cNw3GzgEQXA+YiRG2Vlq7GLaiKQu5CU3EQJ2kDcUF5wDtX+w0CxEZLZ5f6Ka5CLSXTB24PDQ==
+length: 2153
 -->
