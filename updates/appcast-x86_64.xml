@@ -4,35 +4,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.105</title>
-      <pubDate>Mon, 21 Dec 2026 12:46:43 GMT</pubDate>
-      <sparkle:version>217</sparkle:version>
-      <sparkle:shortVersionString>1.2.105</sparkle:shortVersionString>
+      <title>EplayerX 1.2.106</title>
+      <pubDate>Tue, 22 Dec 2026 01:49:55 GMT</pubDate>
+      <sparkle:version>218</sparkle:version>
+      <sparkle:shortVersionString>1.2.106</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 按 ⌘K 打开「快速搜索」，查找影视、服务器、页面和命令。输入拼音首字母也能找到服务器和页面，按 Tab 可切换搜索范围。
-- 收起侧边栏后，可从工具栏打开快速搜索。可在面板内预览 TMDB 结果，也可带着当前关键词进入服务器搜索。
-- 改善网络波动时的播放恢复，减少部分 HLS 视频超时后反复缓冲的问题。
-- 续播时可利用已有缓存加载内嵌字幕，减少重复下载。
-- 修复调整底部字幕位置时，画面上方或中部的标牌字幕也跟着移动的问题。
+- 改善 Emby 播放启动和断线重连，避免提前用掉一次性播放链接。服务器拒绝访问时，减少对同一地址的重复请求。
+- 修复部分区分路径大小写的服务器无法加载视频或外挂字幕的问题。
+- 优化续播时的缓存读取和内嵌字幕加载，减少重复下载。
+- 改善长时间播放网络视频时的内存管理，减少持续缓冲造成的内存增长。
+- 播放 HLS 视频时，如果播放列表跳转到其他站点，播放器会移除原服务器的认证信息。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Press ⌘K to open Quick Search and find movies, shows, servers, pages, and commands. Use pinyin initials to find servers and pages, or press Tab to switch search scopes.
-- Open Quick Search from the toolbar when the sidebar is collapsed. Preview TMDB matches in the panel or carry your query over to server search.
-- Improved recovery on unstable connections to reduce repeated buffering after some HLS streams time out.
-- When you resume playback, the player can load embedded subtitles from the existing cache to avoid downloading the same data again.
-- Fixed an issue where moving dialogue subtitles at the bottom of the screen also moved signs near the top or middle.
+- Improved playback startup and reconnection on Emby. The player avoids using single-use links prematurely and makes fewer repeat requests when a server denies access.
+- Fixed an issue that could prevent videos or external subtitles from loading on servers with case-sensitive paths.
+- Improved cache use when resuming playback to avoid downloading the same data again for embedded subtitles.
+- Reduced memory growth from buffering during long streaming sessions.
+- When an HLS playlist redirects to another site, the player now removes the original server’s authentication headers and cookies.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.105-macos/EplayerX-1.2.105-217-macOS-Intel.zip" sparkle:edSignature="G5yAAa3+CaJd3Eiwf0umLKkBwcttLBw5KAIXJ1U6Vi0PQ4e+0oqh/LGucEe6XdfoJog3vSDi8sjSLCq/Les9BQ==" length="76386914" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.106-macos/EplayerX-1.2.106-218-macOS-Intel.zip" sparkle:edSignature="Fn86bSIbVQpI+4qxYc9Yezm1f3eKvq4wn7yJjMh9I6X28apfwGt1ejzXEwuIcq1OUaK8WZbwsuEJzH7Qy3slDA==" length="76392554" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yrqsdlJfSu+UCAYExrFHIMp9Qnc/2hnx+Uqc4+A7djbLmxtk2tC0XwdqeJORSwXKOZ3QChQYvibHVj1LeudUBw==
-length: 2484
+edSignature: G6GbXF/SMxnk33v9tB3Om36arqVEIF4LbKeamVl7p7/hVx3Fg6IBxKSS5zR2Ts+yusRVjTk4hIYyueT6TK9vAg==
+length: 2353
 -->
