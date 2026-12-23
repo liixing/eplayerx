@@ -4,31 +4,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.107</title>
-      <pubDate>Tue, 22 Dec 2026 08:03:12 GMT</pubDate>
-      <sparkle:version>219</sparkle:version>
-      <sparkle:shortVersionString>1.2.107</sparkle:shortVersionString>
+      <title>EplayerX 1.2.108</title>
+      <pubDate>Wed, 23 Dec 2026 06:57:58 GMT</pubDate>
+      <sparkle:version>220</sparkle:version>
+      <sparkle:shortVersionString>1.2.108</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 改善部分 MKV 视频的字幕同步。音轨比画面更早开始时，内嵌字幕会跟随视频时间轴，快进、快退或续播后也能更准确地显示。
-- 改善音频采样率与输出设备不一致时的音画同步，减少长时间倍速播放时逐渐累积的偏差。
-- 调整电影详情页布局。没有合集的电影会给顶部主图留出更多空间，首屏仍能看到完整的播放资源卡片。
+- 改进 HLS 视频预加载，减少连续请求后续片段时的卡顿。
+- 修复部分 Emby 和 Jellyfin 服务器允许下载却返回 404 的问题。遇到这种情况时，EplayerX 会自动尝试下载所选版本的原始文件。
+- 打开账号页面时先显示上次加载的设备列表。网络刷新失败时，仍可查看已有记录。
+- 氛围光的边缘过渡会随画面大小调整，窗口播放和全屏播放时都更柔和。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Improved subtitle sync in MKV files where an audio track starts before the video. Embedded subtitles now follow the video timeline more closely, including after seeking or resuming playback.
-- Reduced audio and video drift during extended playback at higher speeds when the audio track and output device use different sample rates.
-- Movies outside a collection now have more room for artwork at the top of the details page. The first row of playback sources remains fully visible without scrolling.
+- Improved HLS preloading to reduce stalls when the player requests several segments in a row.
+- Fixed downloads on some Emby and Jellyfin servers that return a 404 despite granting download permission. EplayerX now tries the original file for the selected version automatically.
+- The account page now shows the last known device list while it refreshes. The list stays visible if the refresh fails.
+- Ambient lighting now blends more smoothly into the picture as you resize the window or switch to full screen.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.107-macos/EplayerX-1.2.107-219-macOS-Intel.zip" sparkle:edSignature="NVzjyZoGzP1wq8yrqMyYrUNOEyrQlhqPNaTwkhfYsYz1WfN3sq1/UqVBgWgixp23Gqz2UBW407jBORZ89jftAg==" length="76393131" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.108-macos/EplayerX-1.2.108-220-macOS-Intel.zip" sparkle:edSignature="dgFiBH3CPEKm/5B3x+CESvwebQHl132U2AMI+XODnC/gYBIxl8pykEdgM3RBTtuhpew4SJisx8/WnIw3rGDDCg==" length="76415734" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: DAB1liioWxV0k1cNw3GzgEQXA+YiRG2Vlq7GLaiKQu5CU3EQJ2kDcUF5wDtX+w0CxEZLZ5f6Ka5CLSXTB24PDQ==
-length: 2153
+edSignature: 5hOi0DJ6sfG73bjj0cCsOcVaA8fySC3bLxrmfb4EgkrORbiFg1JvUQDXrSXq8LNXrQYHOQyZprmCqMW+mfC/Bg==
+length: 2185
 -->
