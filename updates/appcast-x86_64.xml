@@ -4,33 +4,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.108</title>
-      <pubDate>Wed, 23 Dec 2026 06:57:58 GMT</pubDate>
-      <sparkle:version>220</sparkle:version>
-      <sparkle:shortVersionString>1.2.108</sparkle:shortVersionString>
+      <title>EplayerX 1.2.109</title>
+      <pubDate>Thu, 24 Dec 2026 07:44:58 GMT</pubDate>
+      <sparkle:version>221</sparkle:version>
+      <sparkle:shortVersionString>1.2.109</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 改进 HLS 视频预加载，减少连续请求后续片段时的卡顿。
-- 修复部分 Emby 和 Jellyfin 服务器允许下载却返回 404 的问题。遇到这种情况时，EplayerX 会自动尝试下载所选版本的原始文件。
-- 打开账号页面时先显示上次加载的设备列表。网络刷新失败时，仍可查看已有记录。
-- 氛围光的边缘过渡会随画面大小调整，窗口播放和全屏播放时都更柔和。
+- 重新打开应用时，首页会先显示上次的「继续观看」列表，减少刷新期间部分记录暂时消失的情况。
+- 暂停播放时立即保存本地进度，方便下次从暂停处继续观看。
+- 媒体库会保留上次获取的电影和剧集数量。还没有统计结果时，不再显示为 0。可在工具栏手动刷新统计。
+- 改进播放链接过期后的自动重试。部分服务器拒绝访问 stream.flv 时，播放器会尝试用不带扩展名的地址从原进度恢复播放。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Improved HLS preloading to reduce stalls when the player requests several segments in a row.
-- Fixed downloads on some Emby and Jellyfin servers that return a 404 despite granting download permission. EplayerX now tries the original file for the selected version automatically.
-- The account page now shows the last known device list while it refreshes. The list stays visible if the refresh fails.
-- Ambient lighting now blends more smoothly into the picture as you resize the window or switch to full screen.
+- When you reopen EplayerX, Home shows your last Continue Watching list while it refreshes, so fewer titles disappear temporarily.
+- Pausing playback now saves your position locally right away, making it easier to pick up where you left off.
+- The library keeps the last known movie and series counts and leaves unknown counts blank instead of showing zero. Use the refresh button in the toolbar to update them.
+- Improved automatic retries when playback links expire. If a server rejects a stream.flv URL, the player can try the same URL without the extension and resume from your last position.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.108-macos/EplayerX-1.2.108-220-macOS-Intel.zip" sparkle:edSignature="dgFiBH3CPEKm/5B3x+CESvwebQHl132U2AMI+XODnC/gYBIxl8pykEdgM3RBTtuhpew4SJisx8/WnIw3rGDDCg==" length="76415734" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.109-macos/EplayerX-1.2.109-221-macOS-Intel.zip" sparkle:edSignature="sbko87m/Lx0cJSK37xwXUuMFS6I9/zUdfQFyHSIYZZTNDg+3Q8jTHW+koibUU245a1sH2nsCmMqKkJxrsf69Cw==" length="76456311" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5hOi0DJ6sfG73bjj0cCsOcVaA8fySC3bLxrmfb4EgkrORbiFg1JvUQDXrSXq8LNXrQYHOQyZprmCqMW+mfC/Bg==
-length: 2185
+edSignature: XxfoEU8LQ4r/5/teEn9J1/atMx9slaAFoubO2y9t2S4Sc1Kyehr2YrdjpIndYG3pVIj8uJs4HD7T1NaTJpyECQ==
+length: 2341
 -->
