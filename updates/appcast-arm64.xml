@@ -4,33 +4,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.109</title>
-      <pubDate>Thu, 24 Dec 2026 07:44:57 GMT</pubDate>
-      <sparkle:version>221</sparkle:version>
-      <sparkle:shortVersionString>1.2.109</sparkle:shortVersionString>
+      <title>EplayerX 1.2.110</title>
+      <pubDate>Fri, 25 Dec 2026 02:50:04 GMT</pubDate>
+      <sparkle:version>222</sparkle:version>
+      <sparkle:shortVersionString>1.2.110</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 重新打开应用时，首页会先显示上次的「继续观看」列表，减少刷新期间部分记录暂时消失的情况。
-- 暂停播放时立即保存本地进度，方便下次从暂停处继续观看。
-- 媒体库会保留上次获取的电影和剧集数量。还没有统计结果时，不再显示为 0。可在工具栏手动刷新统计。
-- 改进播放链接过期后的自动重试。部分服务器拒绝访问 stream.flv 时，播放器会尝试用不带扩展名的地址从原进度恢复播放。
+- 详情页的资源卡片新增播放时长，方便对照文件大小和码率，挑选合适的版本。
+- 连接多个服务器时，「继续观看」会合并重复请求，并在后台整理播放记录，减少首页刷新时的卡顿。
+- 改进部分 MKV 视频的进度定位。连续拖动进度条时，如果跳转失败，播放器会恢复到拖动前的播放或暂停状态。
+- 播放网络视频时，拖动进度条后会沿用已选的连接方式，减少重复切换。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- When you reopen EplayerX, Home shows your last Continue Watching list while it refreshes, so fewer titles disappear temporarily.
-- Pausing playback now saves your position locally right away, making it easier to pick up where you left off.
-- The library keeps the last known movie and series counts and leaves unknown counts blank instead of showing zero. Use the refresh button in the toolbar to update them.
-- Improved automatic retries when playback links expire. If a server rejects a stream.flv URL, the player can try the same URL without the extension and resume from your last position.
+- Resource cards on the details page now show running time alongside file size and bitrate, making it easier to compare versions.
+- When you connect to multiple servers, Continue Watching combines duplicate requests and organizes playback history in the background to keep Home responsive.
+- Improved seeking in some MKV videos. If a seek fails while you scrub repeatedly, the player returns to its previous playing or paused state.
+- Network streams now keep the same connection method when you seek, avoiding unnecessary switches.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.109-macos/EplayerX-1.2.109-221-macOS-Apple-Silicon.zip" sparkle:edSignature="WHXoMy8PtCYiN7hRjBe1uXkfbRaGqL7Sp6OpRadAeFTtpJf5L04MBxYHsap7rT0xyzzYeTn/ceHheAJl62hcAQ==" length="71635870" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.110-macos/EplayerX-1.2.110-222-macOS-Apple-Silicon.zip" sparkle:edSignature="fL7lI1NmVEKCI+rQxNOGpdQxzGhbX3O5/ThyCNBcdNBwXljgmrb+K/xnv37/bilqDgiqfblqElLmkm0ZPADEDg==" length="71680630" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FWW2LcRDpSxO7cYdwtZFl1ulmcGcg7riVesEoI7s0Ztt4wGJ5MCUv6lPH2JRVbiJLIcwo9V411hvFAD2DwZ9Ag==
-length: 2357
+edSignature: PU85X0yDgECVgtxbF8GXQPwg9aqXdMmYPa2I43q0emcTRnK3AZtBZ5PlSTTiVYGerMf6pPAe3WY+joi6Qy5lAQ==
+length: 2260
 -->
