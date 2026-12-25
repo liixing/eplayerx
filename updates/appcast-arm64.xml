@@ -4,33 +4,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.110</title>
-      <pubDate>Fri, 25 Dec 2026 02:50:04 GMT</pubDate>
-      <sparkle:version>222</sparkle:version>
-      <sparkle:shortVersionString>1.2.110</sparkle:shortVersionString>
+      <title>EplayerX 1.2.111</title>
+      <pubDate>Fri, 25 Dec 2026 16:28:21 GMT</pubDate>
+      <sparkle:version>223</sparkle:version>
+      <sparkle:shortVersionString>1.2.111</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 详情页的资源卡片新增播放时长，方便对照文件大小和码率，挑选合适的版本。
-- 连接多个服务器时，「继续观看」会合并重复请求，并在后台整理播放记录，减少首页刷新时的卡顿。
-- 改进部分 MKV 视频的进度定位。连续拖动进度条时，如果跳转失败，播放器会恢复到拖动前的播放或暂停状态。
-- 播放网络视频时，拖动进度条后会沿用已选的连接方式，减少重复切换。
+- 播放网络视频时，播放器会复用已读取的音视频轨道信息，减少首次播放和从上次进度续播时的等待。
+- 在「继续观看」或详情页将 Emby 电影标为已看后，搜索结果和重新打开的详情页会同步显示新状态。取消已看标记时也会同步更新。
+- 修复了部分 MKV 视频从片头开始播放时，第一条内嵌字幕不显示的问题。
+- 修复了打开部分视频时，播放器因重复读取视频轨道信息而崩溃的问题。
+- 调整了首页影片简介、下载提示和设置说明的换行与行距，让长段文字更易阅读。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Resource cards on the details page now show running time alongside file size and bitrate, making it easier to compare versions.
-- When you connect to multiple servers, Continue Watching combines duplicate requests and organizes playback history in the background to keep Home responsive.
-- Improved seeking in some MKV videos. If a seek fails while you scrub repeatedly, the player returns to its previous playing or paused state.
-- Network streams now keep the same connection method when you seek, avoiding unnecessary switches.
+- The player now reuses audio and video track information to reduce wait times when starting or resuming network videos.
+- When you mark an Emby movie as watched in Continue Watching or on its details page, the change now appears in search results and when you reopen the details page. Marking it as unwatched updates both views too.
+- Fixed an issue where the first embedded subtitle could be missing when playing an MKV file from the beginning.
+- Fixed a crash that could occur when the player read video track information twice while opening certain files.
+- Improved line breaks and spacing in Home summaries, download messages, and Settings descriptions to make longer text easier to read.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.110-macos/EplayerX-1.2.110-222-macOS-Apple-Silicon.zip" sparkle:edSignature="fL7lI1NmVEKCI+rQxNOGpdQxzGhbX3O5/ThyCNBcdNBwXljgmrb+K/xnv37/bilqDgiqfblqElLmkm0ZPADEDg==" length="71680630" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.111-macos/EplayerX-1.2.111-223-macOS-Apple-Silicon.zip" sparkle:edSignature="+aFZDVUrK2hBc/dadMXjKycZCgwalYAor/MdU1o2wjU0B/3rYUMI54/CSGFZiX/NdPNjt4DI40+tWfzh4NRXAA==" length="71694496" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PU85X0yDgECVgtxbF8GXQPwg9aqXdMmYPa2I43q0emcTRnK3AZtBZ5PlSTTiVYGerMf6pPAe3WY+joi6Qy5lAQ==
-length: 2260
+edSignature: mvGTW6Ro3ofpFIcWMrkvLP/iUzjVC1h1tUBvHhSGAGpoLw74t14nHNfTyZ33AzYaiBbWhPgOuCynMGSXzI4PDA==
+length: 2551
 -->
