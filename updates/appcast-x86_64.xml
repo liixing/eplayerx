@@ -4,35 +4,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.111</title>
-      <pubDate>Fri, 25 Dec 2026 16:28:22 GMT</pubDate>
-      <sparkle:version>223</sparkle:version>
-      <sparkle:shortVersionString>1.2.111</sparkle:shortVersionString>
+      <title>EplayerX 1.2.112</title>
+      <pubDate>Sun, 27 Dec 2026 02:34:39 GMT</pubDate>
+      <sparkle:version>224</sparkle:version>
+      <sparkle:shortVersionString>1.2.112</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 播放网络视频时，播放器会复用已读取的音视频轨道信息，减少首次播放和从上次进度续播时的等待。
-- 在「继续观看」或详情页将 Emby 电影标为已看后，搜索结果和重新打开的详情页会同步显示新状态。取消已看标记时也会同步更新。
-- 修复了部分 MKV 视频从片头开始播放时，第一条内嵌字幕不显示的问题。
-- 修复了打开部分视频时，播放器因重复读取视频轨道信息而崩溃的问题。
-- 调整了首页影片简介、下载提示和设置说明的换行与行距，让长段文字更易阅读。
+- 编辑首页时，可以为轮播图选择内容来源，已隐藏的影视栏目也能用作轮播图来源。
+- 同时显示两条字幕时，可以在播放器设置中调整主副字幕的间距。
+- 在详情页展开媒体信息后，切换片源或版本不会自动开始播放，方便对比不同版本。
+- 修复了服务器返回的观看时间偏快时，旧记录可能一直排在「继续观看」最前面的问题。
+- 修复了在系列电影中切换影片时，没有背景图的影片仍显示上一部背景图的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- The player now reuses audio and video track information to reduce wait times when starting or resuming network videos.
-- When you mark an Emby movie as watched in Continue Watching or on its details page, the change now appears in search results and when you reopen the details page. Marking it as unwatched updates both views too.
-- Fixed an issue where the first embedded subtitle could be missing when playing an MKV file from the beginning.
-- Fixed a crash that could occur when the player read video track information twice while opening certain files.
-- Improved line breaks and spacing in Home summaries, download messages, and Settings descriptions to make longer text easier to read.
+- Choose which section supplies the Home carousel, including sections hidden from the page.
+- Adjust the gap between primary and secondary subtitles in player settings when both tracks are visible.
+- Compare sources and versions without starting playback by expanding media information on the details page.
+- Fixed an issue where older items could stay at the top of Continue Watching if the server reported a watch time in the future.
+- Fixed an issue where a movie without a backdrop could show the previous movie’s artwork when switching between titles in a collection.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.111-macos/EplayerX-1.2.111-223-macOS-Intel.zip" sparkle:edSignature="Q6a7KWA5w5xVJoQPxd7ksNv6si0F/KIeFAQ6JPlLWQZVPpjqpD/rwGnvuANRcu5fzX2kmnIlH/acmnJT2XceAg==" length="76520131" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.112-macos/EplayerX-1.2.112-224-macOS-Intel.zip" sparkle:edSignature="EJlVD2r/xQjCzXFft/Kd2wFbHil580VwgFbR3T8uO2QQFX2tuIQjCt8YahlJxzaCn4RJ1J/xd+44fNppqLO7Ag==" length="76582837" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FZw6iswb/PWx/Gpvjc5UTKF5XSrprWXeVg6Js/petqaL884O4Ju3OjFJcIRTpWZtN2te41+VE2VvbS9NChi5Aw==
-length: 2535
+edSignature: CPznc68M5Lpt5fqo9x/qvMKzN+9ugkPAkROUHYf/MB5B/zjGfOQmMlMqRvtv9C1HQ3MCSDE0F6MIuoJmw18kDQ==
+length: 2341
 -->
