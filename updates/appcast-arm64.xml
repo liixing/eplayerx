@@ -4,35 +4,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.112</title>
-      <pubDate>Sun, 27 Dec 2026 02:34:38 GMT</pubDate>
-      <sparkle:version>224</sparkle:version>
-      <sparkle:shortVersionString>1.2.112</sparkle:shortVersionString>
+      <title>EplayerX 1.2.113</title>
+      <pubDate>Sun, 27 Dec 2026 09:44:22 GMT</pubDate>
+      <sparkle:version>225</sparkle:version>
+      <sparkle:shortVersionString>1.2.113</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 编辑首页时，可以为轮播图选择内容来源，已隐藏的影视栏目也能用作轮播图来源。
-- 同时显示两条字幕时，可以在播放器设置中调整主副字幕的间距。
-- 在详情页展开媒体信息后，切换片源或版本不会自动开始播放，方便对比不同版本。
-- 修复了服务器返回的观看时间偏快时，旧记录可能一直排在「继续观看」最前面的问题。
-- 修复了在系列电影中切换影片时，没有背景图的影片仍显示上一部背景图的问题。
+- 通过已配对的遥控设备，可以查看并切换 Mac 上正在播放的影片音轨，也可以管理 Emby 和 Jellyfin 服务器及备用线路。
+- 在详情页自动选择片源时，如果找不到上次播放的版本，会优先按你设置的排序挑选，减少切集后选错版本的情况。
+- 系列电影会汇总不同媒体库中同一部影片的观看记录，同时保留已看状态和最远播放进度。
+- 修复了服务器暂时未连通后，跨服搜索可能漏掉可用片源的问题。
+- 改善了部分 E-AC-3 音轨的播放兼容性，减少 TrueHD 和 DTS:X 音轨在数据缺失后出现的音画不同步。
+- 修复了开启氛围光播放部分杜比视界影片时可能发生的崩溃。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Choose which section supplies the Home carousel, including sections hidden from the page.
-- Adjust the gap between primary and secondary subtitles in player settings when both tracks are visible.
-- Compare sources and versions without starting playback by expanding media information on the details page.
-- Fixed an issue where older items could stay at the top of Continue Watching if the server reported a watch time in the future.
-- Fixed an issue where a movie without a backdrop could show the previous movie’s artwork when switching between titles in a collection.
+- Use a paired remote to view and switch audio tracks on your Mac and manage Emby and Jellyfin servers and their backup connections.
+- When the last played version is unavailable, the details page now follows your sort preference when choosing a source for the next episode.
+- Movie collections now combine watch history across libraries, keeping both the watched status and the furthest playback position for each movie.
+- Fixed an issue where cross-server searches could miss available sources after a temporary connection failure.
+- Improved playback of some E-AC-3 tracks and reduced audio drift after gaps in TrueHD and DTS:X tracks.
+- Fixed a possible crash when playing some Dolby Vision videos with ambient lighting enabled.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.112-macos/EplayerX-1.2.112-224-macOS-Apple-Silicon.zip" sparkle:edSignature="28MhBGH/AAgbBDjJ+B1HYrNJElBguTLHvnGnb1O4cstYJlfaOETMnVscLP8sqoD+c0xyHI3Lvk/enFiUIjOwBw==" length="71757055" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.113-macos/EplayerX-1.2.113-225-macOS-Apple-Silicon.zip" sparkle:edSignature="XMERErqXCE+UR1/N5lPktQNfgx6PriiErhnLiYOiU7+0bXghtR9QXvNAVUB+C50AifQFomcQPbnuDgD0j64nDw==" length="71790861" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: cclcagdr3l5xY/ZBaonh37FqOooaVL8T2V9FrRox5ARyEqs9U9EyqSfiCLjyVacLxTUalsSGfAe5a50FBaTMBw==
-length: 2357
+edSignature: QjI4Qec5pCtUtXpYMKFikEkOv/lIKb6+e8C/AMNrN6/NvYblqUANEPwq396/rC3jlMuLlO6JMHokm2PPd+CtAg==
+length: 2703
 -->
