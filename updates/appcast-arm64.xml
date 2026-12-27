@@ -4,37 +4,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Apple-Silicon</title>
     <item>
-      <title>EplayerX 1.2.113</title>
-      <pubDate>Sun, 27 Dec 2026 09:44:22 GMT</pubDate>
-      <sparkle:version>225</sparkle:version>
-      <sparkle:shortVersionString>1.2.113</sparkle:shortVersionString>
+      <title>EplayerX 1.2.114</title>
+      <pubDate>Sun, 27 Dec 2026 15:22:55 GMT</pubDate>
+      <sparkle:version>226</sparkle:version>
+      <sparkle:shortVersionString>1.2.114</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 通过已配对的遥控设备，可以查看并切换 Mac 上正在播放的影片音轨，也可以管理 Emby 和 Jellyfin 服务器及备用线路。
-- 在详情页自动选择片源时，如果找不到上次播放的版本，会优先按你设置的排序挑选，减少切集后选错版本的情况。
-- 系列电影会汇总不同媒体库中同一部影片的观看记录，同时保留已看状态和最远播放进度。
-- 修复了服务器暂时未连通后，跨服搜索可能漏掉可用片源的问题。
-- 改善了部分 E-AC-3 音轨的播放兼容性，减少 TrueHD 和 DTS:X 音轨在数据缺失后出现的音画不同步。
-- 修复了开启氛围光播放部分杜比视界影片时可能发生的崩溃。
+- 在 EplayerX 菜单中选择「连接 AI」，将邀请粘贴给同一局域网内支持 MCP 的 AI 助手。你在 Mac 上授权后，助手就能搜索非私密媒体库并控制播放。
+- Emby 和 Jellyfin 的分卷电影支持连续播放。你可以在详情页选择从哪一卷开始，也可以在播放时右键切换分卷。
+- 调整 ASS 字幕高度时，只有画面底部四分之一区域的字幕会移动，其他位置的招牌翻译和注释保持原位。
+- 字幕高度可以更精细地调整，双字幕间距上限提高到 200%。修复了副字幕短暂消失时主字幕上下跳动的问题。
+- 自定义徽章包支持重命名和分享。右键点按徽章包即可改名，点击旁边的分享按钮可发送徽章包链接。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Use a paired remote to view and switch audio tracks on your Mac and manage Emby and Jellyfin servers and their backup connections.
-- When the last played version is unavailable, the details page now follows your sort preference when choosing a source for the next episode.
-- Movie collections now combine watch history across libraries, keeping both the watched status and the furthest playback position for each movie.
-- Fixed an issue where cross-server searches could miss available sources after a temporary connection failure.
-- Improved playback of some E-AC-3 tracks and reduced audio drift after gaps in TrueHD and DTS:X tracks.
-- Fixed a possible crash when playing some Dolby Vision videos with ambient lighting enabled.
+- Choose Connect AI from the EplayerX menu and paste the invitation into an MCP-compatible assistant on your local network. Once you approve the connection on your Mac, the assistant can search non-private libraries and control playback.
+- Multi-part movies on Emby and Jellyfin now play continuously. Choose a starting part on the details page or right-click during playback to switch parts.
+- Adjusting the vertical position of ASS subtitles now moves only subtitles in the bottom quarter of the video. Translated signs and notes elsewhere stay in place.
+- Fine-tune subtitle height in smaller steps and increase dual-subtitle spacing up to 200%. The primary line now stays in place during gaps in the secondary track.
+- Right-click a custom badge pack to rename it, or use the share button next to it to send a link to the pack.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.113-macos/EplayerX-1.2.113-225-macOS-Apple-Silicon.zip" sparkle:edSignature="XMERErqXCE+UR1/N5lPktQNfgx6PriiErhnLiYOiU7+0bXghtR9QXvNAVUB+C50AifQFomcQPbnuDgD0j64nDw==" length="71790861" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.114-macos/EplayerX-1.2.114-226-macOS-Apple-Silicon.zip" sparkle:edSignature="Gec9+1h6pa19p1wcF8nUzZiZ9u/s++BswberoEwF9uN6oUjgWznphAmp+GQiH7pRSdYkgp/D8xxnq4kEhWKnDg==" length="71927043" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QjI4Qec5pCtUtXpYMKFikEkOv/lIKb6+e8C/AMNrN6/NvYblqUANEPwq396/rC3jlMuLlO6JMHokm2PPd+CtAg==
-length: 2703
+edSignature: LTMwC0+ugjB7W89SSPQXrfE9tWLcDU4m+Z70/pBKXFUJTVJvaOaIi8uqfJC//K1y8oC5/Im9voAfazv0p59YAQ==
+length: 2828
 -->
