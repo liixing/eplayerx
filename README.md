@@ -2,7 +2,7 @@
 
 简体中文 | [English](README.en.md)
 
-EplayerX 的公开反馈与 macOS 下载仓库。
+EplayerX 的公开反馈与桌面端（macOS / Windows）下载仓库。
 
 ## macOS 下载
 
@@ -27,6 +27,10 @@ EplayerX 的公开反馈与 macOS 下载仓库。
 | --- | --- |
 | Apple Silicon | `adbb68ee68e2babf6ac900479e6e582325f1f7c3efc9f783640e52808943bf72` |
 | Intel | `92efa501cf59d36d60b427cf9c51e8a6c4586490ecdff1437e1e084dae8d7d90` |
+
+## Windows 下载
+
+EplayerX Windows 版基于 [MyGo](https://github.com/egoist/mygo) 原生 GPU UI 框架构建，提供 `amd64` 与 `arm64` 安装包及便携版。请在 [Releases](https://github.com/liixing/eplayerx/releases) 中下载最新 Windows 版本。
 
 ## 已购用户从商店版切换
 

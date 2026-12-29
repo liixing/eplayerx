@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | English
 
-The public hub for EplayerX feedback and macOS downloads.
+The public hub for EplayerX feedback and desktop (macOS / Windows) downloads.
 
 ## Download for macOS
 
@@ -27,6 +27,10 @@ Installer downloads are available only for the latest version. Older releases re
 | --- | --- |
 | Apple Silicon | `adbb68ee68e2babf6ac900479e6e582325f1f7c3efc9f783640e52808943bf72` |
 | Intel | `92efa501cf59d36d60b427cf9c51e8a6c4586490ecdff1437e1e084dae8d7d90` |
+
+## Download for Windows
+
+EplayerX for Windows is built with [MyGo](https://github.com/egoist/mygo)'s native GPU UI framework and is available as `amd64` and `arm64` installers and portable builds. Download the latest Windows release from [Releases](https://github.com/liixing/eplayerx/releases).
 
 ## Switching from the App Store version
 
