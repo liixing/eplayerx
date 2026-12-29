@@ -4,35 +4,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.115</title>
-      <pubDate>Mon, 28 Dec 2026 10:35:21 GMT</pubDate>
-      <sparkle:version>227</sparkle:version>
-      <sparkle:shortVersionString>1.2.115</sparkle:shortVersionString>
+      <title>EplayerX 1.2.116</title>
+      <pubDate>Tue, 29 Dec 2026 11:20:49 GMT</pubDate>
+      <sparkle:version>228</sparkle:version>
+      <sparkle:shortVersionString>1.2.116</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 登录 EplayerX 后，在应用菜单中选择「连接 AI」，即可将云端邀请链接发给支持 MCP 的助手，无需连接同一局域网。请只与可信的助手分享链接。
-- 在 Mac 上授权后，助手可以从首页的「继续观看」接着播放非私密内容。重启或升级应用后授权仍然有效。选择「关闭 AI 连接」并确认，即可撤销授权并让原链接失效。
-- 从快速搜索打开完整搜索结果后，点按返回即可回到原来的页面。连续搜索时，每一页都会保留各自的关键词和浏览进度。
-- 首页和完整列表会复用已加载的相同内容，减少重复请求。修复了部分 Emby 剧集因季信息不匹配而显示空列表的问题。
-- 修复了双字幕播放时，副字幕稍晚出现导致主字幕上下跳动的问题。
+- 改进了画面广告识别，减少因平台水印、角落赞助标识或片尾字幕而误跳过正片的情况。
+- 加快了部分网络 MP4 视频的起播速度，减少播放前的等待。
+- 批量下载剧集时，遇到没有可下载版本的单集会自动跳过，继续添加其余剧集。
+- 在 macOS 26 及以上版本使用 Apple 翻译字幕时，如果缺少所需的语言包，可以直接在播放窗口确认下载。
+- 已授权的 AI 助手可以打开媒体库、下载和搜索等页面。连接 Trakt 后，还可以让助手查询观看记录、待看清单和追剧进度。
+- 修复了在 macOS 26 之前的系统上多次进入和退出详情页后，工具栏的返回按钮和其他操作按钮可能显示不全、难以点击的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Sign in to EplayerX and choose Connect AI from the app menu to invite an MCP-compatible assistant over the internet. You no longer need to be on the same local network. Share the link only with an assistant you trust.
-- Once you approve access on your Mac, your assistant can resume non-private titles from Continue Watching on the Home screen. Approval carries over after restarts and updates. Choose Stop AI access and confirm to revoke permission and disable the link.
-- Open full results from Quick Search and go back to the page you were browsing. Each search keeps its own query and place in the results.
-- Home and full lists now reuse matching results to avoid duplicate requests. Fixed an issue where mismatched season information could leave some Emby episode lists empty.
-- Fixed a jump in the primary subtitle line when a secondary subtitle appeared slightly later.
+- Improved on-screen ad detection to reduce accidental skips caused by watermarks, small sponsor logos, or closing credits.
+- Some MP4 videos now start faster when streamed over the network.
+- Batch downloads now skip episodes with no downloadable version and continue adding the remaining episodes.
+- On macOS 26 or later, you can download missing language packs directly from the player when using Apple Translate for subtitles.
+- An authorized AI assistant can now open pages such as Library, Downloads, and Search. If you’ve connected Trakt, you can also ask about your viewing history, watchlist, and episode progress.
+- Fixed an issue on versions earlier than macOS 26 where repeatedly opening and leaving detail pages could clip the Back button and other toolbar controls, making them hard to click.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.115-macos/EplayerX-1.2.115-227-macOS-Intel.zip" sparkle:edSignature="E/2WngQXOW+Zk5v0BYGAHhL46MFEmv8mcooBfbncMswxBJomjtWSs1m6yMkNvfYSGmCK7XQ8vk5Tp7DTHV9CDw==" length="76845868" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.116-macos/EplayerX-1.2.116-228-macOS-Intel.zip" sparkle:edSignature="p6gya/WebGJ30Kioa9TxEeDaCSR5eqBoYZj/rw0VOINIEBnvzBmlX2GXWxAx8akjwZf9Nw2JJrcpGD8GSWOlBw==" length="76933157" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: M8nLn7pWvJsoqM6CjYWWKnWyUk7rpmbCuNIUMhLtWu/jtVOge03AfFa1w4c3uYPm01HhIxZtytfcrC2iETrSDw==
-length: 2931
+edSignature: H9JVJYW8ynIDLM3a5weawc8/iUuQUxnpGFDvg1N61w3vlMCjk7Js4yeha/OVa0IY6czgFcMzXoDZUh/6j3HqAQ==
+length: 2804
 -->
