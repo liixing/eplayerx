@@ -4,35 +4,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.118</title>
-      <pubDate>Wed, 30 Dec 2026 12:41:31 GMT</pubDate>
-      <sparkle:version>231</sparkle:version>
-      <sparkle:shortVersionString>1.2.118</sparkle:shortVersionString>
+      <title>EplayerX 1.2.119</title>
+      <pubDate>Wed, 30 Dec 2026 15:57:08 GMT</pubDate>
+      <sparkle:version>232</sparkle:version>
+      <sparkle:shortVersionString>1.2.119</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 修复了将服务器或网盘移入隐私空间后，普通首页的「继续观看」仍可能显示相关记录的问题。同一部影片在隐私网盘中的播放进度也不会再覆盖普通首页的进度。
-- 支持缓存 HLS 点播视频的分片。回看已缓存的片段时，可减少重复下载。
-- 调整字幕大小或位置时，画面两侧的竖排歌词会保留原有位置，减少对底部对白布局的影响。
-- 改进了中国大陆网络下的线路切换。影视资料或海报加载失败时，应用会自动尝试其他可用线路。
-- 改进了部分播放链接返回 403 错误后的重试机制，退出播放时会取消等待中的重试。
+- 显示或拖动播放控制栏时，被遮挡的对白字幕会自动上移。控制栏隐藏后，字幕会平滑回到原位。画面两侧的竖排歌词保持原位。
+- 修复了部分视频在片尾附近反复重试、无法正常结束的问题。
+- 登录同一账号后，可在设备间同步服务器排列顺序。隐私服务器和本地挂载的位置保持不变。
+- 改进了 Emby 登录状态的同步，减少同步后需要重新登录的情况。同步到新设备的 Silo 账号仍需在该设备上验证受 PIN 保护的用户资料。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Fixed an issue where Continue Watching on the main Home screen could still show items after you made a server or cloud drive private. Watching the same movie on a private drive no longer overwrites your progress on Home.
-- EplayerX now caches segments of on-demand HLS videos, reducing repeat downloads when you rewind.
-- Vertical lyrics along the edges of the picture stay in place when you adjust subtitle size or position, so they’re less likely to shift the dialogue at the bottom.
-- In mainland China, EplayerX now tries an alternate route when movie details or posters fail to load.
-- Improved retries for playback links that return a 403 error. Leaving playback cancels pending retries.
+- Dialogue subtitles move up when the playback controls would cover them, even as you drag the controls. They glide back into place when the controls disappear. Vertical lyrics at the sides stay put.
+- Fixed an issue that could cause some videos to keep retrying near the end instead of finishing normally.
+- Your server order now syncs across devices signed in to the same account. Private servers and local mounts stay in place.
+- Improved Emby sign-in syncing so you’re less likely to need to sign in again. When you sync a Silo account to a new device, PIN-protected profiles still require verification on that device.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.118-macos/EplayerX-1.2.118-231-macOS-Intel.zip" sparkle:edSignature="QR0S+HbBr9aWmhTghTUm1qy4Bi1FtrMgcwfFaMqX/rKuEJ2NmINhXdkRnAqGzOuSyRXzc/JXbfMW5bU7g/B7Cw==" length="77167193" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.119-macos/EplayerX-1.2.119-232-macOS-Intel.zip" sparkle:edSignature="AP+IOCES2cCw5n+WvjHPeSPIMNQIIJTvw/7AV4hC3AhrFtQitTt7ZDd5w1athH8tFoKDLXJKRgz04Ej9V1ShAg==" length="77157944" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HqieIxHUUOmN9rve3LtT5HvNSnizAQOv1I4+NIWq+yLJ9j6lL+MAmpJsY1J1W2MiKCuN2xWRRQLELxoFYpieBg==
-length: 2603
+edSignature: mSc3+yyYE1OGiYYP59DDYILpfrVFPAbSxB6bSpYW4IZJrqQRHM22wjTi0Bv2hgkIDIgptrpT7hshbCNQDFgrCA==
+length: 2405
 -->
