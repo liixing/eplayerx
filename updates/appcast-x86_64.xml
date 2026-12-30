@@ -4,37 +4,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.116</title>
-      <pubDate>Tue, 29 Dec 2026 11:20:49 GMT</pubDate>
-      <sparkle:version>228</sparkle:version>
-      <sparkle:shortVersionString>1.2.116</sparkle:shortVersionString>
+      <title>EplayerX 1.2.117</title>
+      <pubDate>Wed, 30 Dec 2026 06:21:47 GMT</pubDate>
+      <sparkle:version>229</sparkle:version>
+      <sparkle:shortVersionString>1.2.117</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 改进了画面广告识别，减少因平台水印、角落赞助标识或片尾字幕而误跳过正片的情况。
-- 加快了部分网络 MP4 视频的起播速度，减少播放前的等待。
-- 批量下载剧集时，遇到没有可下载版本的单集会自动跳过，继续添加其余剧集。
-- 在 macOS 26 及以上版本使用 Apple 翻译字幕时，如果缺少所需的语言包，可以直接在播放窗口确认下载。
-- 已授权的 AI 助手可以打开媒体库、下载和搜索等页面。连接 Trakt 后，还可以让助手查询观看记录、待看清单和追剧进度。
-- 修复了在 macOS 26 之前的系统上多次进入和退出详情页后，工具栏的返回按钮和其他操作按钮可能显示不全、难以点击的问题。
+- 在播放器的字幕设置中打开「双语字幕上下互换」，即可调换两行字幕的位置。识别出影片或剧集后，播放器会按电影或整部剧记住你的选择。
+- 向左拖窄侧边栏即可切换到紧凑图标模式，为内容留出更多空间。应用会记住侧边栏宽度，搜索服务器时会自动展开。
+- 已授权的 AI 助手可以刮削媒体库、编辑影片信息，也可以修改或删除服务器和线路，操作时不再逐次确认。请只授权可信的助手。
+- 「关闭 AI 连接」现在会暂停连接并保留授权。要让旧链接立即失效，可在账户菜单中选择「重置 MCP 地址」。
+- 改进了连续广告的识别，减少广告角标短暂消失时提前恢复播放的情况。修复了倍速播放时跳过广告偶尔丢失正片首帧的问题。
+- 修复了部分网盘挂载的备注在同步后丢失的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Improved on-screen ad detection to reduce accidental skips caused by watermarks, small sponsor logos, or closing credits.
-- Some MP4 videos now start faster when streamed over the network.
-- Batch downloads now skip episodes with no downloadable version and continue adding the remaining episodes.
-- On macOS 26 or later, you can download missing language packs directly from the player when using Apple Translate for subtitles.
-- An authorized AI assistant can now open pages such as Library, Downloads, and Search. If you’ve connected Trakt, you can also ask about your viewing history, watchlist, and episode progress.
-- Fixed an issue on versions earlier than macOS 26 where repeatedly opening and leaving detail pages could clip the Back button and other toolbar controls, making them hard to click.
+- Swap the top and bottom lines of bilingual subtitles in the player’s subtitle settings. Once EplayerX identifies a movie or series, it remembers your choice for that movie or the entire series.
+- Drag the sidebar narrower to switch to icons and make more room for your library. EplayerX remembers the width and expands the sidebar when you search for a server.
+- Authorized AI assistants can fetch and edit library metadata and change or delete servers and routes without asking for confirmation each time. Only grant access to assistants you trust.
+- Stopping AI access now pauses the connection and keeps your approval. To invalidate the old link immediately, choose Reset MCP Address in the account menu.
+- Improved detection of back-to-back ads so playback is less likely to resume early when an ad label briefly disappears. Fixed an issue that could drop the first frame after an ad break at faster playback speeds.
+- Fixed an issue that could cause notes on mounted cloud folders to disappear after syncing.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.116-macos/EplayerX-1.2.116-228-macOS-Intel.zip" sparkle:edSignature="p6gya/WebGJ30Kioa9TxEeDaCSR5eqBoYZj/rw0VOINIEBnvzBmlX2GXWxAx8akjwZf9Nw2JJrcpGD8GSWOlBw==" length="76933157" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.117-macos/EplayerX-1.2.117-229-macOS-Intel.zip" sparkle:edSignature="2tYbX7o/J/wlnbk8Ys8Nr55GEhDxzbloTdwo8l4JMdrQENaYl8QCoot4APOPIEHsN35aH4wsKA2ed33u7uSQBg==" length="77064179" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: H9JVJYW8ynIDLM3a5weawc8/iUuQUxnpGFDvg1N61w3vlMCjk7Js4yeha/OVa0IY6czgFcMzXoDZUh/6j3HqAQ==
-length: 2804
+edSignature: 4H5KLl8F5qJUD4hAyILZTNXQX38FAtQ9w7OEnVl7r64Q18PnHqILsE+z1Pby+EY/vJHPsvZIFVNkfWqluYkSCQ==
+length: 3148
 -->
