@@ -4,37 +4,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.117</title>
-      <pubDate>Wed, 30 Dec 2026 06:21:47 GMT</pubDate>
-      <sparkle:version>229</sparkle:version>
-      <sparkle:shortVersionString>1.2.117</sparkle:shortVersionString>
+      <title>EplayerX 1.2.118</title>
+      <pubDate>Wed, 30 Dec 2026 12:41:31 GMT</pubDate>
+      <sparkle:version>231</sparkle:version>
+      <sparkle:shortVersionString>1.2.118</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 在播放器的字幕设置中打开「双语字幕上下互换」，即可调换两行字幕的位置。识别出影片或剧集后，播放器会按电影或整部剧记住你的选择。
-- 向左拖窄侧边栏即可切换到紧凑图标模式，为内容留出更多空间。应用会记住侧边栏宽度，搜索服务器时会自动展开。
-- 已授权的 AI 助手可以刮削媒体库、编辑影片信息，也可以修改或删除服务器和线路，操作时不再逐次确认。请只授权可信的助手。
-- 「关闭 AI 连接」现在会暂停连接并保留授权。要让旧链接立即失效，可在账户菜单中选择「重置 MCP 地址」。
-- 改进了连续广告的识别，减少广告角标短暂消失时提前恢复播放的情况。修复了倍速播放时跳过广告偶尔丢失正片首帧的问题。
-- 修复了部分网盘挂载的备注在同步后丢失的问题。
+- 修复了将服务器或网盘移入隐私空间后，普通首页的「继续观看」仍可能显示相关记录的问题。同一部影片在隐私网盘中的播放进度也不会再覆盖普通首页的进度。
+- 支持缓存 HLS 点播视频的分片。回看已缓存的片段时，可减少重复下载。
+- 调整字幕大小或位置时，画面两侧的竖排歌词会保留原有位置，减少对底部对白布局的影响。
+- 改进了中国大陆网络下的线路切换。影视资料或海报加载失败时，应用会自动尝试其他可用线路。
+- 改进了部分播放链接返回 403 错误后的重试机制，退出播放时会取消等待中的重试。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Swap the top and bottom lines of bilingual subtitles in the player’s subtitle settings. Once EplayerX identifies a movie or series, it remembers your choice for that movie or the entire series.
-- Drag the sidebar narrower to switch to icons and make more room for your library. EplayerX remembers the width and expands the sidebar when you search for a server.
-- Authorized AI assistants can fetch and edit library metadata and change or delete servers and routes without asking for confirmation each time. Only grant access to assistants you trust.
-- Stopping AI access now pauses the connection and keeps your approval. To invalidate the old link immediately, choose Reset MCP Address in the account menu.
-- Improved detection of back-to-back ads so playback is less likely to resume early when an ad label briefly disappears. Fixed an issue that could drop the first frame after an ad break at faster playback speeds.
-- Fixed an issue that could cause notes on mounted cloud folders to disappear after syncing.
+- Fixed an issue where Continue Watching on the main Home screen could still show items after you made a server or cloud drive private. Watching the same movie on a private drive no longer overwrites your progress on Home.
+- EplayerX now caches segments of on-demand HLS videos, reducing repeat downloads when you rewind.
+- Vertical lyrics along the edges of the picture stay in place when you adjust subtitle size or position, so they’re less likely to shift the dialogue at the bottom.
+- In mainland China, EplayerX now tries an alternate route when movie details or posters fail to load.
+- Improved retries for playback links that return a 403 error. Leaving playback cancels pending retries.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.117-macos/EplayerX-1.2.117-229-macOS-Intel.zip" sparkle:edSignature="2tYbX7o/J/wlnbk8Ys8Nr55GEhDxzbloTdwo8l4JMdrQENaYl8QCoot4APOPIEHsN35aH4wsKA2ed33u7uSQBg==" length="77064179" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.118-macos/EplayerX-1.2.118-231-macOS-Intel.zip" sparkle:edSignature="QR0S+HbBr9aWmhTghTUm1qy4Bi1FtrMgcwfFaMqX/rKuEJ2NmINhXdkRnAqGzOuSyRXzc/JXbfMW5bU7g/B7Cw==" length="77167193" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4H5KLl8F5qJUD4hAyILZTNXQX38FAtQ9w7OEnVl7r64Q18PnHqILsE+z1Pby+EY/vJHPsvZIFVNkfWqluYkSCQ==
-length: 3148
+edSignature: HqieIxHUUOmN9rve3LtT5HvNSnizAQOv1I4+NIWq+yLJ9j6lL+MAmpJsY1J1W2MiKCuN2xWRRQLELxoFYpieBg==
+length: 2603
 -->
