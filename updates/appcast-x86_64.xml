@@ -4,31 +4,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.120</title>
-      <pubDate>Fri, 01 Jan 2027 05:31:49 GMT</pubDate>
-      <sparkle:version>233</sparkle:version>
-      <sparkle:shortVersionString>1.2.120</sparkle:shortVersionString>
+      <title>EplayerX 1.2.121</title>
+      <pubDate>Fri, 01 Jan 2027 17:32:21 GMT</pubDate>
+      <sparkle:version>234</sparkle:version>
+      <sparkle:shortVersionString>1.2.121</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 打开剧集详情页时，EplayerX 会一边读取 Trakt 观看进度，一边在媒体服务器上查找片源，让你更快开始播放下一集。
-- 离开详情页时会取消未完成的片源查询，减少快速切换剧集时的后台请求。
-- 外挂字幕自动同步现已始终开启，播放菜单中移除了对应开关。即使你之前关闭过这项功能，升级后也会自动尝试同步。
+- 在播放器的「更多」→「控件与交互」中，可以把选集、切换片源、音轨、字幕等按钮放到控制栏、收进「更多」或隐藏。窗口变窄时，放不下的按钮会自动收进「更多」。
+- 字幕设置新增「字幕避让播放控件」，默认开启。如果希望字幕在控制栏出现时保持原位，可以关闭它。
+- 播放 HLS 点播视频时，播放器会提前缓存后续片段，减少网络波动造成的等待。
+- 修复了部分视频缺少解码器时只播放声音、没有画面的问题。遇到不支持的视频编码时，播放器会提示原因。
+- 修复了从「我的媒体」进入媒体库后，工具栏有时不显示排序按钮的问题。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- When you open a show’s details, EplayerX checks your Trakt progress and looks for available streams on your media servers at the same time, so you can start the next episode sooner.
-- Leaving a show’s details cancels pending lookups, reducing background requests when you switch between shows.
-- EplayerX now tries to sync external subtitles automatically, even if you previously turned this feature off. The separate switch has been removed from the playback menu.
+- Open Controls in the player’s Tools menu to put buttons such as Episodes, Switch Source, Audio and Subtitles on the playback bar, move them to Tools or hide them. When the window narrows, buttons that no longer fit move to Tools automatically.
+- Keep Subtitles Above Playback Controls is on by default. Turn it off in subtitle settings if you prefer subtitles to stay in place when the controls appear.
+- EplayerX now preloads upcoming segments of on-demand HLS videos to reduce buffering when network speeds fluctuate.
+- Fixed an issue where some videos played with sound but no picture when a decoder was missing. The player now tells you when it can’t decode the video.
+- Fixed a missing Sort button when opening a library from My Media.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.120-macos/EplayerX-1.2.120-233-macOS-Intel.zip" sparkle:edSignature="2GcHpwNqUeKkZw7eP7Ak5Xz1inKwXZ9RyWaUt8DQxveyhJkeY5dSqvMjon8Pq2f9zqL6SEaBSfLMLalHu8KXDg==" length="77160478" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.121-macos/EplayerX-1.2.121-234-macOS-Intel.zip" sparkle:edSignature="yvXq5zG+LOmxIL44AN/HP99bwg++ZKcKbk7RDgW6AAH1c3FwarrbOnYhLNkcQhbGqpT5wS6leYtiOAEyqZgpAQ==" length="77209739" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rY92hsE7a+riQK0H9V/OP/wT7q/RZI30+2K3D/3+JnX/8gDDyKO5e7vJgjroS5SOIDmEzQI7oFp3CaOqgHoiCA==
-length: 2107
+edSignature: MRERX8pADYEd5WYJhucZCFRUSf+qgxvt2+MMhZhVMZ5qLC5oTh9bsHF/GPoEwbCPIHoNyOlrO8TPDVe9H1pqAw==
+length: 2692
 -->
