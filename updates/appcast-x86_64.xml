@@ -4,33 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>EplayerX — Intel</title>
     <item>
-      <title>EplayerX 1.2.119</title>
-      <pubDate>Wed, 30 Dec 2026 15:57:08 GMT</pubDate>
-      <sparkle:version>232</sparkle:version>
-      <sparkle:shortVersionString>1.2.119</sparkle:shortVersionString>
+      <title>EplayerX 1.2.120</title>
+      <pubDate>Fri, 01 Jan 2027 05:31:49 GMT</pubDate>
+      <sparkle:version>233</sparkle:version>
+      <sparkle:shortVersionString>1.2.120</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown">## 更新内容
 
-- 显示或拖动播放控制栏时，被遮挡的对白字幕会自动上移。控制栏隐藏后，字幕会平滑回到原位。画面两侧的竖排歌词保持原位。
-- 修复了部分视频在片尾附近反复重试、无法正常结束的问题。
-- 登录同一账号后，可在设备间同步服务器排列顺序。隐私服务器和本地挂载的位置保持不变。
-- 改进了 Emby 登录状态的同步，减少同步后需要重新登录的情况。同步到新设备的 Silo 账号仍需在该设备上验证受 PIN 保护的用户资料。
+- 打开剧集详情页时，EplayerX 会一边读取 Trakt 观看进度，一边在媒体服务器上查找片源，让你更快开始播放下一集。
+- 离开详情页时会取消未完成的片源查询，减少快速切换剧集时的后台请求。
+- 外挂字幕自动同步现已始终开启，播放菜单中移除了对应开关。即使你之前关闭过这项功能，升级后也会自动尝试同步。
 
 需要 macOS 12.0 或更高版本。
 
 ## What's New
 
-- Dialogue subtitles move up when the playback controls would cover them, even as you drag the controls. They glide back into place when the controls disappear. Vertical lyrics at the sides stay put.
-- Fixed an issue that could cause some videos to keep retrying near the end instead of finishing normally.
-- Your server order now syncs across devices signed in to the same account. Private servers and local mounts stay in place.
-- Improved Emby sign-in syncing so you’re less likely to need to sign in again. When you sync a Silo account to a new device, PIN-protected profiles still require verification on that device.
+- When you open a show’s details, EplayerX checks your Trakt progress and looks for available streams on your media servers at the same time, so you can start the next episode sooner.
+- Leaving a show’s details cancels pending lookups, reducing background requests when you switch between shows.
+- EplayerX now tries to sync external subtitles automatically, even if you previously turned this feature off. The separate switch has been removed from the playback menu.
 
 Requires macOS 12.0 or later.
 </description>
-      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.119-macos/EplayerX-1.2.119-232-macOS-Intel.zip" sparkle:edSignature="AP+IOCES2cCw5n+WvjHPeSPIMNQIIJTvw/7AV4hC3AhrFtQitTt7ZDd5w1athH8tFoKDLXJKRgz04Ej9V1ShAg==" length="77157944" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/liixing/eplayerx/releases/download/v1.2.120-macos/EplayerX-1.2.120-233-macOS-Intel.zip" sparkle:edSignature="2GcHpwNqUeKkZw7eP7Ak5Xz1inKwXZ9RyWaUt8DQxveyhJkeY5dSqvMjon8Pq2f9zqL6SEaBSfLMLalHu8KXDg==" length="77160478" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mSc3+yyYE1OGiYYP59DDYILpfrVFPAbSxB6bSpYW4IZJrqQRHM22wjTi0Bv2hgkIDIgptrpT7hshbCNQDFgrCA==
-length: 2405
+edSignature: rY92hsE7a+riQK0H9V/OP/wT7q/RZI30+2K3D/3+JnX/8gDDyKO5e7vJgjroS5SOIDmEzQI7oFp3CaOqgHoiCA==
+length: 2107
 -->
